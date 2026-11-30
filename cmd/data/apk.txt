@@ -11855,8 +11855,10 @@ pkg:apk/alpine/iec16022-doc
 pkg:apk/alpine/ifplugd
 pkg:apk/alpine/ifplugd-doc
 pkg:apk/alpine/ifstate
+pkg:apk/alpine/ifstate-bash-completion
 pkg:apk/alpine/ifstate-openrc
 pkg:apk/alpine/ifstate-pyc
+pkg:apk/alpine/ifstate-zsh-completion
 pkg:apk/alpine/iftop
 pkg:apk/alpine/iftop-doc
 pkg:apk/alpine/ifupdown
@@ -19315,6 +19317,7 @@ pkg:apk/alpine/lua5.5-compat53
 pkg:apk/alpine/lua5.5-connman_dbus
 pkg:apk/alpine/lua5.5-coxpcall
 pkg:apk/alpine/lua5.5-cqueues
+pkg:apk/alpine/lua5.5-cqueues-pushy
 pkg:apk/alpine/lua5.5-crypt
 pkg:apk/alpine/lua5.5-curl
 pkg:apk/alpine/lua5.5-dbg
@@ -19340,6 +19343,14 @@ pkg:apk/alpine/lua5.5-hiredis
 pkg:apk/alpine/lua5.5-http
 pkg:apk/alpine/lua5.5-iconv
 pkg:apk/alpine/lua5.5-jsonschema
+pkg:apk/alpine/lua5.5-lanes
+pkg:apk/alpine/lua5.5-lapis
+pkg:apk/alpine/lua5.5-lapis-annotate
+pkg:apk/alpine/lua5.5-lapis-bayes
+pkg:apk/alpine/lua5.5-lapis-console
+pkg:apk/alpine/lua5.5-lapis-eswidget
+pkg:apk/alpine/lua5.5-lapis-exceptions
+pkg:apk/alpine/lua5.5-lapis-openrc
 pkg:apk/alpine/lua5.5-ldap
 pkg:apk/alpine/lua5.5-ldbus
 pkg:apk/alpine/lua5.5-lgi
@@ -28557,6 +28568,7 @@ pkg:apk/alpine/php86-pecl-ds
 pkg:apk/alpine/php86-pecl-ev
 pkg:apk/alpine/php86-pecl-event
 pkg:apk/alpine/php86-pecl-excimer
+pkg:apk/alpine/php86-pecl-grpc
 pkg:apk/alpine/php86-pecl-igbinary
 pkg:apk/alpine/php86-pecl-imagick
 pkg:apk/alpine/php86-pecl-imagick-dev
@@ -36241,6 +36253,7 @@ pkg:apk/alpine/qt5-qdbusviewer
 pkg:apk/alpine/qt5-qt3d
 pkg:apk/alpine/qt5-qt3d-dev
 pkg:apk/alpine/qt5-qt3d-doc
+pkg:apk/alpine/qt5-qtarcan
 pkg:apk/alpine/qt5-qtbase
 pkg:apk/alpine/qt5-qtbase-dbg
 pkg:apk/alpine/qt5-qtbase-dev
@@ -36362,6 +36375,7 @@ pkg:apk/alpine/qt6-qt3d
 pkg:apk/alpine/qt6-qt3d-dev
 pkg:apk/alpine/qt6-qt5compat
 pkg:apk/alpine/qt6-qt5compat-dev
+pkg:apk/alpine/qt6-qtarcan
 pkg:apk/alpine/qt6-qtbase
 pkg:apk/alpine/qt6-qtbase-dbg
 pkg:apk/alpine/qt6-qtbase-dev
@@ -36457,6 +36471,7 @@ pkg:apk/alpine/qt6-qtwebview-dev
 pkg:apk/alpine/qt6-qwt
 pkg:apk/alpine/qt6-qwt-designer
 pkg:apk/alpine/qt6ct
+pkg:apk/alpine/qtarcan
 pkg:apk/alpine/qtchooser
 pkg:apk/alpine/qtchooser-doc
 pkg:apk/alpine/qtcontacts-sqlite
