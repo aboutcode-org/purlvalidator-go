@@ -1158,6 +1158,7 @@ pkg:composer/4picht/ip
 pkg:composer/4picht/upgradephp
 pkg:composer/4players/odin-tokens
 pkg:composer/4port/ocean-tracking
+pkg:composer/4rn0/statamic-captains-log
 pkg:composer/4rn0/statamic-cp-bar
 pkg:composer/4rn0/statamic-image-colors
 pkg:composer/4rn0/statamic-image-editor
@@ -2726,7 +2727,9 @@ pkg:composer/abduns/laravel-vcard
 pkg:composer/abduns/qrcode
 pkg:composer/abduns/vcard
 pkg:composer/abdur-rahaman/icon
+pkg:composer/abdur-rahaman/index-now
 pkg:composer/abdur-rahaman/laravel-api-responder
+pkg:composer/abdur-rahaman/laravel-bd-payment
 pkg:composer/abdur-rahaman/laravel-seo
 pkg:composer/abdur-rahaman/redx-courier
 pkg:composer/abduraim/package-test
@@ -3077,6 +3080,7 @@ pkg:composer/abolaradev/action-rate-limiter
 pkg:composer/abolaradev/authora
 pkg:composer/abolaradev/geo-guard
 pkg:composer/abolaradev/jalali-date-picker
+pkg:composer/abolaradev/laravel-dockerize
 pkg:composer/abolaradev/livewire-rate-limiter
 pkg:composer/abolaradev/navix
 pkg:composer/abolaradev/otp
@@ -4498,6 +4502,7 @@ pkg:composer/adachsoft/action
 pkg:composer/adachsoft/action-contracts
 pkg:composer/adachsoft/action-json-file
 pkg:composer/adachsoft/action-webhook
+pkg:composer/adachsoft/agent-knowledge-contracts
 pkg:composer/adachsoft/agent-manager-lib
 pkg:composer/adachsoft/agent-manager-tool
 pkg:composer/adachsoft/agent-routing
@@ -4505,12 +4510,14 @@ pkg:composer/adachsoft/agent-rule
 pkg:composer/adachsoft/agent-rule-contract
 pkg:composer/adachsoft/agent-rule-tool
 pkg:composer/adachsoft/agent-rules-prompt-function
+pkg:composer/adachsoft/agent-usage-report
 pkg:composer/adachsoft/ai-3d-generation-contracts
 pkg:composer/adachsoft/ai-3d-generation-tripo
 pkg:composer/adachsoft/ai-agent
 pkg:composer/adachsoft/ai-agent-budget-monitor
 pkg:composer/adachsoft/ai-agent-config-repository
 pkg:composer/adachsoft/ai-agent-config-repository-json
+pkg:composer/adachsoft/ai-agent-context-composer
 pkg:composer/adachsoft/ai-agent-context-message-injector
 pkg:composer/adachsoft/ai-agent-context-tool-compaction
 pkg:composer/adachsoft/ai-agent-context-tool-window-compaction
@@ -4520,6 +4527,7 @@ pkg:composer/adachsoft/ai-agent-factory
 pkg:composer/adachsoft/ai-agent-final-report
 pkg:composer/adachsoft/ai-agent-kv-memory-tool
 pkg:composer/adachsoft/ai-agent-memory-budget-tool
+pkg:composer/adachsoft/ai-agent-scratchpad-tool
 pkg:composer/adachsoft/ai-agent-stats
 pkg:composer/adachsoft/ai-agent-working-memory-tool
 pkg:composer/adachsoft/ai-conversation-model
@@ -4574,6 +4582,7 @@ pkg:composer/adachsoft/automation
 pkg:composer/adachsoft/automation-contracts
 pkg:composer/adachsoft/automation-json-file
 pkg:composer/adachsoft/automation-symfony-bundle
+pkg:composer/adachsoft/available-tools
 pkg:composer/adachsoft/blender-tool
 pkg:composer/adachsoft/calendar
 pkg:composer/adachsoft/calendar-contracts
@@ -4594,6 +4603,7 @@ pkg:composer/adachsoft/command-runner-tool
 pkg:composer/adachsoft/composer-editor
 pkg:composer/adachsoft/composer-json-fixer
 pkg:composer/adachsoft/composer-lib
+pkg:composer/adachsoft/composer-package-browser-tool
 pkg:composer/adachsoft/composer-tool
 pkg:composer/adachsoft/console-internal
 pkg:composer/adachsoft/console-io
@@ -4646,6 +4656,8 @@ pkg:composer/adachsoft/image-editor-lib
 pkg:composer/adachsoft/image-read-tool
 pkg:composer/adachsoft/image-reader-contracts
 pkg:composer/adachsoft/image-reader-lib
+pkg:composer/adachsoft/image-vectorizer-contracts
+pkg:composer/adachsoft/image-vectorizer-vtracer
 pkg:composer/adachsoft/internet-search-contract
 pkg:composer/adachsoft/internet-search-gemini-deep-research
 pkg:composer/adachsoft/internet-search-perplexity
@@ -4668,6 +4680,7 @@ pkg:composer/adachsoft/mcp-contracts
 pkg:composer/adachsoft/mcp-tool
 pkg:composer/adachsoft/model-pricing-ai-model-list
 pkg:composer/adachsoft/model-pricing-api-bundle
+pkg:composer/adachsoft/model-pricing-automation-action
 pkg:composer/adachsoft/model-pricing-contracts
 pkg:composer/adachsoft/model-pricing-http-client
 pkg:composer/adachsoft/model-pricing-lib
@@ -4722,10 +4735,16 @@ pkg:composer/adachsoft/principal-contact-json-file
 pkg:composer/adachsoft/principal-contracts
 pkg:composer/adachsoft/principal-group
 pkg:composer/adachsoft/principal-group-json-file
+pkg:composer/adachsoft/project-config-lib
 pkg:composer/adachsoft/project-map
+pkg:composer/adachsoft/project-map-prompt-function
 pkg:composer/adachsoft/project-map-tool
+pkg:composer/adachsoft/project-search-lib
 pkg:composer/adachsoft/project-validator
+pkg:composer/adachsoft/project-validator-changelog
 pkg:composer/adachsoft/project-validator-composer-json
+pkg:composer/adachsoft/project-validator-readme
+pkg:composer/adachsoft/project-workspace
 pkg:composer/adachsoft/prompt-manager-lib
 pkg:composer/adachsoft/prompt-manager-tool
 pkg:composer/adachsoft/prompt-template-lib
@@ -4763,6 +4782,7 @@ pkg:composer/adachsoft/social-post-pinterest
 pkg:composer/adachsoft/ssh-gate
 pkg:composer/adachsoft/ssh-tool
 pkg:composer/adachsoft/static-class-finder
+pkg:composer/adachsoft/svg-to-stl
 pkg:composer/adachsoft/symfony-console-io
 pkg:composer/adachsoft/symfony-console-tool
 pkg:composer/adachsoft/symfony-skeleton
@@ -4777,6 +4797,7 @@ pkg:composer/adachsoft/text-editor
 pkg:composer/adachsoft/text-search
 pkg:composer/adachsoft/text-to-audio-contract
 pkg:composer/adachsoft/text-to-audio-xai
+pkg:composer/adachsoft/tool-hint-agent-knowledge
 pkg:composer/adachsoft/usefultoolbox
 pkg:composer/adachsoft/usefultoolbox-bundle
 pkg:composer/adachsoft/vector-store-contracts
@@ -4803,6 +4824,7 @@ pkg:composer/adachsoft/workflow-launcher-contract-tests
 pkg:composer/adachsoft/workflow-launcher-contracts
 pkg:composer/adachsoft/workflow-launcher-symfony-bundle
 pkg:composer/adachsoft/workflow-scheduler-bridge
+pkg:composer/adachsoft/workflow-step-brand
 pkg:composer/adachsoft/workflow-step-dns
 pkg:composer/adachsoft/workflow-step-mail
 pkg:composer/adachsoft/workflow-step-social
@@ -9256,6 +9278,7 @@ pkg:composer/airsane/laravel_model_generator
 pkg:composer/airsane/torrent-name-parser
 pkg:composer/airship/airship-php
 pkg:composer/airship/flagger
+pkg:composer/airsoft-defense/connector
 pkg:composer/airsuite/flysystem-openstack
 pkg:composer/airtable-php/airtable-php
 pkg:composer/airtimerewards/ar-connect-sdk
@@ -10728,6 +10751,7 @@ pkg:composer/alar/template
 pkg:composer/alar/vagrant-skeleton
 pkg:composer/alaracreative/tagorama
 pkg:composer/alareis/composer-cleanup
+pkg:composer/alareqi/filament-ai-assistant
 pkg:composer/alareqi/filament-app-version-manager
 pkg:composer/alareqi/filament-captcha-field
 pkg:composer/alareqi/filament-pwa
@@ -13827,6 +13851,7 @@ pkg:composer/alibabacloud/quotas
 pkg:composer/alibabacloud/quotas-20200510
 pkg:composer/alibabacloud/qwenb2bchat-20261105
 pkg:composer/alibabacloud/qwenb2bchat-20261121
+pkg:composer/alibabacloud/qwenb2bchat-20261127
 pkg:composer/alibabacloud/qwenb2bmed-20261116
 pkg:composer/alibabacloud/qwenb2bmed-20261121
 pkg:composer/alibabacloud/qweneduaisuite-20261102
@@ -15857,10 +15882,13 @@ pkg:composer/alvarolordelo/yii2-materialize
 pkg:composer/alvarorosado/event-driven-kafka-messenger-transport
 pkg:composer/alvazz/ohohmnm
 pkg:composer/alveby/atrium
+pkg:composer/alveby/atrium-1c
 pkg:composer/alveby/atrium-2fa
 pkg:composer/alveby/atrium-ai
 pkg:composer/alveby/atrium-backup
 pkg:composer/alveby/atrium-bitrix
+pkg:composer/alveby/atrium-bitrix24
+pkg:composer/alveby/atrium-blocks
 pkg:composer/alveby/atrium-brands
 pkg:composer/alveby/atrium-catalog
 pkg:composer/alveby/atrium-custom-fields
@@ -15868,6 +15896,8 @@ pkg:composer/alveby/atrium-docs
 pkg:composer/alveby/atrium-errors
 pkg:composer/alveby/atrium-faq
 pkg:composer/alveby/atrium-forms
+pkg:composer/alveby/atrium-integrations
+pkg:composer/alveby/atrium-language
 pkg:composer/alveby/atrium-menus
 pkg:composer/alveby/atrium-monitoring
 pkg:composer/alveby/atrium-news
@@ -15880,6 +15910,7 @@ pkg:composer/alveby/atrium-solutions
 pkg:composer/alveby/atrium-stores
 pkg:composer/alveby/atrium-team
 pkg:composer/alveby/atrium-theme
+pkg:composer/alveby/atrium-tracker
 pkg:composer/alveby/atrium-wordpress
 pkg:composer/alveby/laravel-queue-manager
 pkg:composer/alveos/phpqrcode
@@ -350057,6 +350088,8 @@ pkg:composer/uam/twig-i18n-extension
 pkg:composer/uams-web/aether-alpine-csp-forms
 pkg:composer/uams-web/aether-calculators
 pkg:composer/uams-web/aether-campus
+pkg:composer/uams-web/aether-classifieds
+pkg:composer/uams-web/aether-clinical
 pkg:composer/uams-web/aether-enums
 pkg:composer/uams-web/aether-fieldtypes
 pkg:composer/uams-web/aether-form-settings
@@ -350067,6 +350100,7 @@ pkg:composer/uams-web/aether-listings-management
 pkg:composer/uams-web/aether-logo-list
 pkg:composer/uams-web/aether-multisite-forms
 pkg:composer/uams-web/aether-page-builder
+pkg:composer/uams-web/aether-pages
 pkg:composer/uams-web/aether-people
 pkg:composer/uams-web/aether-posts
 pkg:composer/uams-web/aether-redirects
@@ -362179,6 +362213,7 @@ pkg:composer/wainwright-dev/casinodog-api-client
 pkg:composer/wainwright/panel
 pkg:composer/waisee/dbaluev-library
 pkg:composer/waiszer/tenants-redis
+pkg:composer/waitaamon/larafresco
 pkg:composer/waitaamon/storix
 pkg:composer/waiterphp/admin
 pkg:composer/waiterphp/app
@@ -380515,6 +380550,7 @@ pkg:composer/yii2-extensions/asset-bootstrap5
 pkg:composer/yii2-extensions/asset-popper
 pkg:composer/yii2-extensions/bootstrap5
 pkg:composer/yii2-extensions/bootstrap6
+pkg:composer/yii2-extensions/csv-export
 pkg:composer/yii2-extensions/datetime-picker
 pkg:composer/yii2-extensions/debug
 pkg:composer/yii2-extensions/dynamicform
@@ -382591,6 +382627,7 @@ pkg:composer/yoya/io_av1
 pkg:composer/yoya/io_avif
 pkg:composer/yoya/io_bit
 pkg:composer/yoya/io_exif
+pkg:composer/yoya/io_f4v
 pkg:composer/yoya/io_flv
 pkg:composer/yoya/io_gif
 pkg:composer/yoya/io_heif
@@ -382599,13 +382636,21 @@ pkg:composer/yoya/io_icc
 pkg:composer/yoya/io_isobmff
 pkg:composer/yoya/io_jpeg
 pkg:composer/yoya/io_jpeg2000
+pkg:composer/yoya/io_jpegxr
 pkg:composer/yoya/io_matroska
+pkg:composer/yoya/io_mfi
 pkg:composer/yoya/io_midi
 pkg:composer/yoya/io_png
+pkg:composer/yoya/io_smaf
 pkg:composer/yoya/io_soundfont
 pkg:composer/yoya/io_swf
 pkg:composer/yoya/io_tiff
+pkg:composer/yoya/io_ttf
+pkg:composer/yoya/io_vp6
+pkg:composer/yoya/io_wav
 pkg:composer/yoya/io_webp
+pkg:composer/yoya/io_zip
+pkg:composer/yoya/io_zlib
 pkg:composer/yoya/php-svg
 pkg:composer/yoye/redis-broker
 pkg:composer/yozaz/laravel-swiftmailer
@@ -384870,11 +384915,15 @@ pkg:composer/zdenekdrahos/profiler-tools
 pkg:composer/zdenekgebauer/cnb-client
 pkg:composer/zdenekgebauer/codeception-email-mailhog
 pkg:composer/zdenekgebauer/dosiero
+pkg:composer/zdenekgebauer/events
 pkg:composer/zdenekgebauer/ftp-client
 pkg:composer/zdenekgebauer/google-tag-manager
+pkg:composer/zdenekgebauer/id-file
 pkg:composer/zdenekgebauer/month-calendar
+pkg:composer/zdenekgebauer/router
 pkg:composer/zdenekgebauer/sitemap-writer
 pkg:composer/zdenekgebauer/template
+pkg:composer/zdenekgebauer/utils
 pkg:composer/zdenekzahor/webfontloader
 pkg:composer/zdeshniy89/test
 pkg:composer/zdirnecamlcs96/laravel-auth
@@ -389614,6 +389663,7 @@ pkg:composer/zyan/work-wechat
 pkg:composer/zyb/php-socket-io
 pkg:composer/zyberspace/steam-web-api-client
 pkg:composer/zyberspace/telegram-cli-client
+pkg:composer/zyberspace/yaml-surgeon
 pkg:composer/zyberware/bootstrap-template
 pkg:composer/zyberware/var-manager
 pkg:composer/zyblog/wx-mp-cloud-http-api
