@@ -10433,6 +10433,7 @@ pkg:cargo/antigen-fingerprint
 pkg:cargo/antigen-macros
 pkg:cargo/antigravity
 pkg:cargo/antigravity-codes
+pkg:cargo/antigravity-multi-account
 pkg:cargo/antigravity-powerline
 pkg:cargo/antigravity-sdk-rust
 pkg:cargo/antigravity-setup-system
@@ -70049,6 +70050,7 @@ pkg:cargo/dbopt-core
 pkg:cargo/dbos
 pkg:cargo/dbos-cli
 pkg:cargo/dbos-core
+pkg:cargo/dbos-enterprise
 pkg:cargo/dbos-macros
 pkg:cargo/dbos-server
 pkg:cargo/dbos-transact
@@ -100337,6 +100339,7 @@ pkg:cargo/flatrecord
 pkg:cargo/flatrecord-derive
 pkg:cargo/flatrv
 pkg:cargo/flats
+pkg:cargo/flatshade
 pkg:cargo/flatted
 pkg:cargo/flatten
 pkg:cargo/flatten-directory
@@ -109885,6 +109888,7 @@ pkg:cargo/generational-indextree
 pkg:cargo/generational-lru
 pkg:cargo/generational_array
 pkg:cargo/generational_indexlist
+pkg:cargo/generational_table
 pkg:cargo/generational_token_list
 pkg:cargo/generational_vector
 pkg:cargo/generations
@@ -115498,6 +115502,7 @@ pkg:cargo/gonk
 pkg:cargo/gonk-core
 pkg:cargo/gonk-database
 pkg:cargo/gonk-player
+pkg:cargo/gonogo
 pkg:cargo/gonyyi
 pkg:cargo/gonzales
 pkg:cargo/gonzalo
@@ -120460,6 +120465,7 @@ pkg:cargo/gs-quant-skills
 pkg:cargo/gs-rs
 pkg:cargo/gs-rust-cache
 pkg:cargo/gs-waveform-measurements
+pkg:cargo/gs-waveform-store
 pkg:cargo/gs-xml-parser
 pkg:cargo/gs1
 pkg:cargo/gs1-decoder-client
@@ -132270,6 +132276,7 @@ pkg:cargo/hyperinfer-router
 pkg:cargo/hyperinfer-server
 pkg:cargo/hyperion
 pkg:cargo/hyperion-framework
+pkg:cargo/hyperion-photon-mc
 pkg:cargo/hyperion-transport
 pkg:cargo/hyperion-vault
 pkg:cargo/hyperion-vault-core
@@ -132822,6 +132829,8 @@ pkg:cargo/hyte
 pkg:cargo/hytra
 pkg:cargo/hyttp
 pkg:cargo/hytui
+pkg:cargo/hyuskui
+pkg:cargo/hyuskui-qrcode
 pkg:cargo/hyve
 pkg:cargo/hyve-api
 pkg:cargo/hyve-cli
@@ -144343,6 +144352,7 @@ pkg:cargo/js0_captcha
 pkg:cargo/js2rust
 pkg:cargo/js2rust-bridge
 pkg:cargo/js2rust-bridge-macro
+pkg:cargo/js2rust-predicate
 pkg:cargo/js2zig-build
 pkg:cargo/js2zig-core
 pkg:cargo/js8call_lib
@@ -150747,6 +150757,7 @@ pkg:cargo/kit-forecast
 pkg:cargo/kit-git-bridge
 pkg:cargo/kit-keystore
 pkg:cargo/kit-macros
+pkg:cargo/kit-mcp
 pkg:cargo/kit-rpc
 pkg:cargo/kit-rs
 pkg:cargo/kit-serve
@@ -197949,6 +197960,7 @@ pkg:cargo/nlmrs
 pkg:cargo/nln
 pkg:cargo/nlog
 pkg:cargo/nlopt
+pkg:cargo/nlopt4r
 pkg:cargo/nloq
 pkg:cargo/nlp
 pkg:cargo/nlp-annotations
@@ -202834,7 +202846,14 @@ pkg:cargo/oauth-db-cli
 pkg:cargo/oauth-device-flows
 pkg:cargo/oauth-lib
 pkg:cargo/oauth-mock
+pkg:cargo/oauth-provider
+pkg:cargo/oauth-provider-axum
+pkg:cargo/oauth-provider-mcp
+pkg:cargo/oauth-provider-postgres
 pkg:cargo/oauth-provider-rs
+pkg:cargo/oauth-provider-sqlite
+pkg:cargo/oauth-provider-storage-tests
+pkg:cargo/oauth-provider-verify
 pkg:cargo/oauth-providers
 pkg:cargo/oauth-resource-server
 pkg:cargo/oauth-testharness
@@ -211061,6 +211080,7 @@ pkg:cargo/ottotom-testsupport
 pkg:cargo/ottr
 pkg:cargo/ottr_main
 pkg:cargo/ottr_window
+pkg:cargo/otttter-icon
 pkg:cargo/otunnel
 pkg:cargo/otwin-core
 pkg:cargo/otx-format
@@ -211212,6 +211232,7 @@ pkg:cargo/outlook-pst
 pkg:cargo/outlook-pst-fixed
 pkg:cargo/outlook-pst-ost
 pkg:cargo/outlook-pst-rw
+pkg:cargo/outloud
 pkg:cargo/outmove
 pkg:cargo/outmove-common
 pkg:cargo/outofmemory
@@ -221854,6 +221875,7 @@ pkg:cargo/picoem-common
 pkg:cargo/picoem-debug
 pkg:cargo/picoem-devices
 pkg:cargo/picoframe-core
+pkg:cargo/picogent
 pkg:cargo/picogrep
 pkg:cargo/picoguard
 pkg:cargo/picohttpparser-sys
@@ -222832,6 +222854,7 @@ pkg:cargo/pipconf
 pkg:cargo/pipe
 pkg:cargo/pipe-adapter-mail
 pkg:cargo/pipe-adapter-sdk
+pkg:cargo/pipe-async
 pkg:cargo/pipe-audit
 pkg:cargo/pipe-audit-core
 pkg:cargo/pipe-chain
@@ -228093,6 +228116,7 @@ pkg:cargo/pragma_sys
 pkg:cargo/pragmastat
 pkg:cargo/pragmatic-segmenter
 pkg:cargo/prague
+pkg:cargo/praguedb
 pkg:cargo/prahsys-toml
 pkg:cargo/prai
 pkg:cargo/praisonai
@@ -231786,6 +231810,7 @@ pkg:cargo/proxctl
 pkg:cargo/proxctl-bindings
 pkg:cargo/proxelar
 pkg:cargo/proxelar-proto
+pkg:cargo/proxenos
 pkg:cargo/proxer
 pkg:cargo/proxi
 pkg:cargo/proxide
@@ -248454,6 +248479,7 @@ pkg:cargo/ridl-mcp
 pkg:cargo/ridl-proto
 pkg:cargo/ridl-rt
 pkg:cargo/ridl-rt-conformance
+pkg:cargo/ridl-rt-timed
 pkg:cargo/ridl-sem
 pkg:cargo/ridl-syntax
 pkg:cargo/ridl-transport-ws
@@ -249396,6 +249422,8 @@ pkg:cargo/ringhopper
 pkg:cargo/ringhopper-macros
 pkg:cargo/ringhopper-proc
 pkg:cargo/ringhopper-strings
+pkg:cargo/ringhuddle-api
+pkg:cargo/ringhuddle-cli
 pkg:cargo/ringi
 pkg:cargo/ringil
 pkg:cargo/ringkernel
@@ -273040,6 +273068,7 @@ pkg:cargo/shade
 pkg:cargo/shade-attestation
 pkg:cargo/shade-proxy
 pkg:cargo/shade_runner
+pkg:cargo/shadeform-cli-rs
 pkg:cargo/shader-crusher
 pkg:cargo/shader-prepper
 pkg:cargo/shader-reflect
@@ -275212,6 +275241,7 @@ pkg:cargo/shuvarie-highlight
 pkg:cargo/shuvarie-llm
 pkg:cargo/shuvarie-lsp
 pkg:cargo/shuvarie-mcp
+pkg:cargo/shux
 pkg:cargo/shuxue
 pkg:cargo/shuyi
 pkg:cargo/shuyi-alloc-count
@@ -275224,6 +275254,7 @@ pkg:cargo/shuyi-embed-macros
 pkg:cargo/shuyi-net
 pkg:cargo/shuyi-platform
 pkg:cargo/shuyi-playdate
+pkg:cargo/shuyi-procgen
 pkg:cargo/shuyi-script
 pkg:cargo/shuyi-sound
 pkg:cargo/shuyi-sound-out
@@ -308517,6 +308548,7 @@ pkg:cargo/tmpdir
 pkg:cargo/tmpfile
 pkg:cargo/tmpl
 pkg:cargo/tmpl-cli
+pkg:cargo/tmpl-core
 pkg:cargo/tmpl-resolver
 pkg:cargo/tmplgen
 pkg:cargo/tmplr
@@ -326837,6 +326869,7 @@ pkg:cargo/vanargand-wallet
 pkg:cargo/vanaspati
 pkg:cargo/vanavro
 pkg:cargo/vandam
+pkg:cargo/vandelay
 pkg:cargo/vane
 pkg:cargo/vane-banner
 pkg:cargo/vane-client-sdk
@@ -327331,6 +327364,9 @@ pkg:cargo/vatcheckapi
 pkg:cargo/vates
 pkg:cargo/vatf
 pkg:cargo/vatfluid
+pkg:cargo/vatly-api
+pkg:cargo/vatly-fluent
+pkg:cargo/vatly-laravel-rust
 pkg:cargo/vatsim-api
 pkg:cargo/vatsim_utils
 pkg:cargo/vauban-claim
@@ -337453,6 +337489,7 @@ pkg:cargo/wgpu-playground
 pkg:cargo/wgpu-pp
 pkg:cargo/wgpu-primitives
 pkg:cargo/wgpu-profiler
+pkg:cargo/wgpu-pwsh
 pkg:cargo/wgpu-remote
 pkg:cargo/wgpu-sha1
 pkg:cargo/wgpu-shader-types
@@ -352347,6 +352384,12 @@ pkg:cargo/zuit-report
 pkg:cargo/zuit-show
 pkg:cargo/zuix
 pkg:cargo/zuk
+pkg:cargo/zukai-cli
+pkg:cargo/zukai-confluence
+pkg:cargo/zukai-kata
+pkg:cargo/zukai-lower
+pkg:cargo/zukai-model
+pkg:cargo/zukai-render
 pkg:cargo/zukan
 pkg:cargo/zuko
 pkg:cargo/zul
