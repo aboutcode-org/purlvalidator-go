@@ -1490,6 +1490,11 @@ pkg:apk/alpine/avfs-libs
 pkg:apk/alpine/avida
 pkg:apk/alpine/avizo
 pkg:apk/alpine/avizo-scripts
+pkg:apk/alpine/avm
+pkg:apk/alpine/avm-dev
+pkg:apk/alpine/avm-doc
+pkg:apk/alpine/avm-libs
+pkg:apk/alpine/avm-static
 pkg:apk/alpine/avr-libc
 pkg:apk/alpine/avr-libc-doc
 pkg:apk/alpine/avra
@@ -2538,6 +2543,7 @@ pkg:apk/alpine/bluez
 pkg:apk/alpine/bluez-alsa
 pkg:apk/alpine/bluez-alsa-doc
 pkg:apk/alpine/bluez-alsa-openrc
+pkg:apk/alpine/bluez-alsa-systemd
 pkg:apk/alpine/bluez-alsa-utils
 pkg:apk/alpine/bluez-bccmd
 pkg:apk/alpine/bluez-btmgmt
@@ -9254,6 +9260,10 @@ pkg:apk/alpine/git-machete-zsh-completion
 pkg:apk/alpine/git-manpages
 pkg:apk/alpine/git-metafile
 pkg:apk/alpine/git-p4
+pkg:apk/alpine/git-pages
+pkg:apk/alpine/git-pages-cli
+pkg:apk/alpine/git-pages-openrc
+pkg:apk/alpine/git-pages-systemd
 pkg:apk/alpine/git-perl
 pkg:apk/alpine/git-prompt
 pkg:apk/alpine/git-quick-stats
@@ -9282,10 +9292,16 @@ pkg:apk/alpine/git-zsh-completion
 pkg:apk/alpine/git2json
 pkg:apk/alpine/git2json-pyc
 pkg:apk/alpine/gitea
+pkg:apk/alpine/gitea-cli
+pkg:apk/alpine/gitea-cli-bash-completion
+pkg:apk/alpine/gitea-cli-doc
+pkg:apk/alpine/gitea-cli-fish-completion
+pkg:apk/alpine/gitea-cli-zsh-completion
 pkg:apk/alpine/gitea-doc
 pkg:apk/alpine/gitea-openrc
 pkg:apk/alpine/gitea-runner
 pkg:apk/alpine/gitea-runner-openrc
+pkg:apk/alpine/gitea-runner-systemd
 pkg:apk/alpine/gitg
 pkg:apk/alpine/gitg-dev
 pkg:apk/alpine/gitg-doc
