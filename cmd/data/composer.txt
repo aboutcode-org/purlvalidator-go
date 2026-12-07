@@ -38906,6 +38906,7 @@ pkg:composer/beyondcode/expose
 pkg:composer/beyondcode/fathom-api
 pkg:composer/beyondcode/forge-cli
 pkg:composer/beyondcode/helo-laravel
+pkg:composer/beyondcode/laravel-ai-sdk-claude
 pkg:composer/beyondcode/laravel-ask-database
 pkg:composer/beyondcode/laravel-comments
 pkg:composer/beyondcode/laravel-confirm-email
@@ -48248,6 +48249,7 @@ pkg:composer/bulkgate/php-sdk
 pkg:composer/bulkgate/plugin
 pkg:composer/bulkgate/sms
 pkg:composer/bulkgate/utils
+pkg:composer/bulksmsiraq/php-sdk
 pkg:composer/bulkto/bulkto-client
 pkg:composer/bulldesk/granatum-php
 pkg:composer/bulldog-creative/slimcd
@@ -50517,6 +50519,7 @@ pkg:composer/calendarific/php-calendarific
 pkg:composer/calendart/calendart
 pkg:composer/calendart/google-adapter
 pkg:composer/calendart/office365-adapter
+pkg:composer/calendify/core
 pkg:composer/calesj/laravel-vue-starter-kit
 pkg:composer/calevans/answer-engine-optimization
 pkg:composer/calevans/skeleton
@@ -50681,9 +50684,12 @@ pkg:composer/calliostro/php-discogs-api
 pkg:composer/calliostro/spotify-bundle
 pkg:composer/calliostro/spotify-client
 pkg:composer/calliostro/spotify-web-api-bundle
+pkg:composer/callismart/background
+pkg:composer/callismart/cache
 pkg:composer/callismart/dbprism
 pkg:composer/callismart/dto
 pkg:composer/callismart/http
+pkg:composer/callismart/i18n
 pkg:composer/callismart/mail
 pkg:composer/callismart/request-parser
 pkg:composer/callismart/smliser-update-client
@@ -57553,6 +57559,7 @@ pkg:composer/cicnavi/pirac
 pkg:composer/cicnavi/simple-file-cache-php
 pkg:composer/cicnavi/simplesamlphp-module-profilepage
 pkg:composer/cico_wang/aliyun-sms
+pkg:composer/cicocash/cicopay
 pkg:composer/cid/laravel-keycloak-cid
 pkg:composer/cidaas/cidaas-for-typo3
 pkg:composer/cidaas/oauth2-cidaas
@@ -59607,6 +59614,8 @@ pkg:composer/cloudcommerce/admin-activity-tracker
 pkg:composer/cloudcommerce/cachewarmer
 pkg:composer/cloudcommerce/donation
 pkg:composer/cloudcommerce/skip-recaptcha
+pkg:composer/cloudcompute/telegram-ads-mcp
+pkg:composer/cloudcompute/vk-ads-mcp
 pkg:composer/cloudconceptes/wopenssl
 pkg:composer/cloudcontactai/ccai-php
 pkg:composer/cloudcontrol/phpcclib
@@ -64693,6 +64702,7 @@ pkg:composer/compensate/dummy-pkg
 pkg:composer/comperio/domain-specific-query
 pkg:composer/comperio/silverstripe-cms
 pkg:composer/comperio/silverstripe-framework
+pkg:composer/compertme/password-policy
 pkg:composer/comphp/api
 pkg:composer/comphp/assets
 pkg:composer/comphp/auth
@@ -64785,6 +64795,7 @@ pkg:composer/componenta/auth-session-http
 pkg:composer/componenta/auth-token
 pkg:composer/componenta/auth-totp
 pkg:composer/componenta/auth-webauthn
+pkg:composer/componenta/backoff
 pkg:composer/componenta/byte
 pkg:composer/componenta/caster
 pkg:composer/componenta/class-finder
@@ -64815,11 +64826,14 @@ pkg:composer/componenta/error-renderer-symfony
 pkg:composer/componenta/error-renderer-whoops
 pkg:composer/componenta/event
 pkg:composer/componenta/file-hasher
+pkg:composer/componenta/file-reader
+pkg:composer/componenta/file-writer
 pkg:composer/componenta/filter
 pkg:composer/componenta/hasher
 pkg:composer/componenta/http
 pkg:composer/componenta/http-body-parsing-middleware
 pkg:composer/componenta/http-cache
+pkg:composer/componenta/http-cookie
 pkg:composer/componenta/http-cors-middleware
 pkg:composer/componenta/http-csrf-middleware
 pkg:composer/componenta/http-emitter
@@ -64837,11 +64851,13 @@ pkg:composer/componenta/http-trusted-proxy-middleware
 pkg:composer/componenta/identity
 pkg:composer/componenta/image-compressor
 pkg:composer/componenta/image-converter
+pkg:composer/componenta/image-metadata
 pkg:composer/componenta/interceptor
 pkg:composer/componenta/interceptor-app
 pkg:composer/componenta/ip-address
 pkg:composer/componenta/iterator
 pkg:composer/componenta/middleware-factory
+pkg:composer/componenta/mime-type
 pkg:composer/componenta/mimetype-detector
 pkg:composer/componenta/paginator
 pkg:composer/componenta/password
@@ -64852,7 +64868,10 @@ pkg:composer/componenta/policy
 pkg:composer/componenta/policy-app
 pkg:composer/componenta/priority-list
 pkg:composer/componenta/profiler
+pkg:composer/componenta/random-token
 pkg:composer/componenta/reflection
+pkg:composer/componenta/resource-stream-reader
+pkg:composer/componenta/resource-stream-writer
 pkg:composer/componenta/router
 pkg:composer/componenta/router-app
 pkg:composer/componenta/scope
@@ -64860,6 +64879,8 @@ pkg:composer/componenta/serialize-interceptor
 pkg:composer/componenta/session
 pkg:composer/componenta/skeleton
 pkg:composer/componenta/stream-iterator
+pkg:composer/componenta/stream-reader
+pkg:composer/componenta/stream-writer
 pkg:composer/componenta/templater
 pkg:composer/componenta/templater-app
 pkg:composer/componenta/tokenizer
@@ -65179,19 +65200,27 @@ pkg:composer/con4gis/tracking-android
 pkg:composer/con4gis/travel-costs
 pkg:composer/con4gis/visualization
 pkg:composer/conan/silverstripe-data-object-utils
+pkg:composer/conao3/leanfran
 pkg:composer/concave/bkash
 pkg:composer/concentrix/module-corporate-group
 pkg:composer/concept-image/laravel-checks
+pkg:composer/concept-image/laravel-fortress
 pkg:composer/concept-image/laravel-stubs
+pkg:composer/concept-image/php-file-editor
 pkg:composer/concept-image/wp-acorn-stubs
+pkg:composer/concept-image/wp-ajax
 pkg:composer/concept-image/wp-archive-base
 pkg:composer/concept-image/wp-base-nav
 pkg:composer/concept-image/wp-blocks
+pkg:composer/concept-image/wp-core-ui
 pkg:composer/concept-image/wp-cron
 pkg:composer/concept-image/wp-csp
 pkg:composer/concept-image/wp-custom-post-types
+pkg:composer/concept-image/wp-data-seeder
 pkg:composer/concept-image/wp-footer-base
+pkg:composer/concept-image/wp-fortress
 pkg:composer/concept-image/wp-header
+pkg:composer/concept-image/wp-hook-attributes
 pkg:composer/concept-image/wp-make-block
 pkg:composer/concept-image/wp-make-cpt
 pkg:composer/concept-image/wp-markdown
@@ -65290,9 +65319,14 @@ pkg:composer/concept7/laravel-nbo
 pkg:composer/concept7/laravel-sendinblue
 pkg:composer/concept7/laravel-supervisord-monitor
 pkg:composer/concept7/nbo-php-sdk
+pkg:composer/concept7/statamic-bard-set-clipboard
+pkg:composer/concept7/statamic-data-layer-connector
+pkg:composer/concept7/statamic-favorites
 pkg:composer/concept7/statamic-health
 pkg:composer/concept7/statamic-mailerlite
+pkg:composer/concept7/statamic-mailerlite-connector
 pkg:composer/concept7/statamic-optimize-stache
+pkg:composer/concept7/statamic-salesforce-connector
 pkg:composer/concept7/wordpress-kite
 pkg:composer/conceptbyte/null-object
 pkg:composer/conceptbyte/time-traveller
@@ -65606,6 +65640,7 @@ pkg:composer/connect232/cakephp-upload
 pkg:composer/connect232/cakephp4-faqs
 pkg:composer/connect232/carousel-videos
 pkg:composer/connect24/connect24
+pkg:composer/connecta-ag/t3footnotes
 pkg:composer/connected-company/conexteo-notifier
 pkg:composer/connecteev/pixabay-php-api
 pkg:composer/connectholland/accompli-daemon-task
@@ -65781,6 +65816,7 @@ pkg:composer/consensus/behat-drupal-context
 pkg:composer/consensus/d2-cli
 pkg:composer/consensus/php-d2
 pkg:composer/consent-studio/laravel
+pkg:composer/consentinel/module-cookie-consent
 pkg:composer/consentmanager/consentmanager4oxid
 pkg:composer/consentmanger/consentmanager-v2
 pkg:composer/conserto/pomm-bundle
@@ -65801,6 +65837,7 @@ pkg:composer/considbrs-webdev/modularity-opening-hours
 pkg:composer/considbrs-webdev/modularity-quick-links
 pkg:composer/considbrs-webdev/modularity-simpleview-events
 pkg:composer/considbrs-webdev/renewpage-scheduled-page-reviews
+pkg:composer/considbrs-webdev/revisionary-municipio-frontend
 pkg:composer/considbrs-webdev/scheduled-page-reviews
 pkg:composer/considbrs-webdev/typesense-search
 pkg:composer/considbrs-webdev/utilities
@@ -65916,6 +65953,7 @@ pkg:composer/constanze-standard/http-server-router
 pkg:composer/constanze-standard/request-handler
 pkg:composer/constanze-standard/routing
 pkg:composer/constelation/shared
+pkg:composer/constile/gate
 pkg:composer/constlab/data-transfer-object
 pkg:composer/constlab/wp-cartonbox-shortcode
 pkg:composer/constpb/amo-placeholder
@@ -66370,6 +66408,9 @@ pkg:composer/content-a/upn-qr
 pkg:composer/content-extract/content-processor
 pkg:composer/content-pilot/public-post-preview
 pkg:composer/content-pilot/wp-plugin-update-checker
+pkg:composer/content-true/bank-file-tool-reconciliation
+pkg:composer/content-true/image-unblur-pixel-compare
+pkg:composer/content-true/live-swap-face-frame-audit
 pkg:composer/contentacms/contenta_jsonapi
 pkg:composer/contentasaurus/c-rex-admin
 pkg:composer/contentasaurus/c-rex-runtime
@@ -66482,6 +66523,7 @@ pkg:composer/contoweb/delivery-calculator
 pkg:composer/contoweb/laravel-abacus-api
 pkg:composer/contoweb/laravel-pdflib
 pkg:composer/contoweb/laravel-privacy-retention
+pkg:composer/contractlayer/econtract-laravel
 pkg:composer/contractless/contractless-php-rpc
 pkg:composer/contractors-es/php-api
 pkg:composer/contrainteractive/content-scheduler
@@ -66694,6 +66736,9 @@ pkg:composer/convertaja/sdk
 pkg:composer/convertapi/convertapi-php
 pkg:composer/convertcart/analytics
 pkg:composer/convertcom/php-sdk
+pkg:composer/converter-studio/converter-studio-php
+pkg:composer/converter-studio/craft-converter-studio
+pkg:composer/converter-studio/typo3-converter-studio
 pkg:composer/converthub/php-sdk
 pkg:composer/convertim/convertim-oauth2
 pkg:composer/convertim/convertim-php
@@ -66732,6 +66777,7 @@ pkg:composer/cookiemc337/nicapi-client
 pkg:composer/cookiemc337/ts3audiobot
 pkg:composer/cookiemc337/virtualizor-php-lib
 pkg:composer/cookies-eater/yii2-validators
+pkg:composer/cookiescript/module-banner
 pkg:composer/cooky/url-router
 pkg:composer/cool/common
 pkg:composer/coolanole/yii2-gallery-manager
@@ -66826,6 +66872,8 @@ pkg:composer/coolr/elasticsearch-orm
 pkg:composer/coolrist/role-based-email-validator
 pkg:composer/coolrunner/business-central-sdk
 pkg:composer/coolsam/excel-import
+pkg:composer/coolsam/filament-chrome
+pkg:composer/coolsam/filament-grid
 pkg:composer/coolsam/flatpickr
 pkg:composer/coolsam/laravel-mongodb-world
 pkg:composer/coolsam/laravel-report-generator
@@ -66940,6 +66988,7 @@ pkg:composer/copyleaks/copyleaks
 pkg:composer/copyleaks/php-plagiarism-checker
 pkg:composer/copylian/waybill
 pkg:composer/copyrenzhe/phptaf-ide-helper
+pkg:composer/copytop/copytop
 pkg:composer/coquardcyr/scb-payment-api
 pkg:composer/coquibot/coqui
 pkg:composer/coquibot/coqui-space-manager
@@ -67060,9 +67109,11 @@ pkg:composer/core23/mime-util
 pkg:composer/core23/monolog-filters
 pkg:composer/core23/piwik-bundle
 pkg:composer/core23/setlistfm-api
+pkg:composer/core23/setlistfm-bundle
 pkg:composer/core23/shariff-bundle
 pkg:composer/core23/sitemap-bundle
 pkg:composer/core23/twig-extensions
+pkg:composer/core45/coreshop-videocore
 pkg:composer/core45/laravel-baselinker
 pkg:composer/core45/laravel-cookieconsent
 pkg:composer/core45/laravel-h-captcha
@@ -67298,16 +67349,19 @@ pkg:composer/coretsia/framework
 pkg:composer/coretsia/platform-cli
 pkg:composer/coretsia/platform-errors
 pkg:composer/coretsia/platform-http
+pkg:composer/coretsia/platform-http-app
 pkg:composer/coretsia/platform-logging
 pkg:composer/coretsia/platform-metrics
 pkg:composer/coretsia/platform-problem-details
 pkg:composer/coretsia/platform-redaction
+pkg:composer/coretsia/platform-routing
 pkg:composer/coretsia/platform-tracing
 pkg:composer/coretsia/platform-worker
 pkg:composer/coretsia/skeleton
 pkg:composer/coreui/coreui
 pkg:composer/coreui/coreui-pro
 pkg:composer/coreuxio/lib
+pkg:composer/corevia-framework/corevia
 pkg:composer/corevisys/laravel-license-client
 pkg:composer/corevitals/auditron
 pkg:composer/coreway/dummy-pkg
@@ -67663,6 +67717,7 @@ pkg:composer/cosmicvibes/xtrem-scale
 pkg:composer/cosmin-ciolacu/eu-vat-number-validator
 pkg:composer/cosmin-ciolacu/simple-xml-to-array
 pkg:composer/cosmin-ciolacu/zipper
+pkg:composer/cosmira/conform
 pkg:composer/cosmira/envelope
 pkg:composer/cosmira/lua-builder
 pkg:composer/cosmira/nginx-pushstream-broadcaster
@@ -67830,6 +67885,7 @@ pkg:composer/course-link/laravel-polish-payments
 pkg:composer/course-link/omnibill
 pkg:composer/course-link/omnipay-polish-payments
 pkg:composer/coursearc/php-lib
+pkg:composer/courseexe/realtime
 pkg:composer/coursehero/assetic-bundle
 pkg:composer/coursehero/reqy
 pkg:composer/coursehero/theia
@@ -68142,12 +68198,15 @@ pkg:composer/crabphp/clockwerk
 pkg:composer/crabphp/crab
 pkg:composer/crabphp/crab-web
 pkg:composer/crabphp/framework
+pkg:composer/crabphp/mail
+pkg:composer/crabphp/mcp
 pkg:composer/crabphp/myphp
 pkg:composer/crabphp/openapi
 pkg:composer/crabphp/psx
 pkg:composer/crabphp/redis
 pkg:composer/crabphp/runs
 pkg:composer/crabphp/s3
+pkg:composer/crabphp/sentry
 pkg:composer/crabphp/tide
 pkg:composer/crabstudio/ace
 pkg:composer/crabstudio/app
@@ -68321,6 +68380,7 @@ pkg:composer/craftcms/stripe
 pkg:composer/craftcms/url-validator
 pkg:composer/craftcms/vue-asset
 pkg:composer/craftcms/webhooks
+pkg:composer/craftcms/wp-import
 pkg:composer/craftcms/yii2-adapter
 pkg:composer/craftcms/yii2-cache-cascade
 pkg:composer/craftcms/yii2-dynamodb
@@ -68558,12 +68618,15 @@ pkg:composer/crawlora/appstore
 pkg:composer/crawlora/bbb
 pkg:composer/crawlora/bing
 pkg:composer/crawlora/bo3
+pkg:composer/crawlora/boardgamegeek
 pkg:composer/crawlora/brave
 pkg:composer/crawlora/cardmarket
 pkg:composer/crawlora/cricbuzz
+pkg:composer/crawlora/draftkings
 pkg:composer/crawlora/dramabox
 pkg:composer/crawlora/duckduckgo
 pkg:composer/crawlora/ebay
+pkg:composer/crawlora/faceit
 pkg:composer/crawlora/fanduel
 pkg:composer/crawlora/flashscore
 pkg:composer/crawlora/fortnite
@@ -68573,16 +68636,21 @@ pkg:composer/crawlora/google
 pkg:composer/crawlora/googleplay
 pkg:composer/crawlora/gosugamers
 pkg:composer/crawlora/imdb
+pkg:composer/crawlora/instagram
 pkg:composer/crawlora/jumia
 pkg:composer/crawlora/kick
 pkg:composer/crawlora/lichess
+pkg:composer/crawlora/linkedin
 pkg:composer/crawlora/lolesports
+pkg:composer/crawlora/mlb
 pkg:composer/crawlora/modrinth
+pkg:composer/crawlora/nba
 pkg:composer/crawlora/opendota
 pkg:composer/crawlora/openligadb
 pkg:composer/crawlora/reddit
 pkg:composer/crawlora/rednote
 pkg:composer/crawlora/reelshort
+pkg:composer/crawlora/rottentomatoes
 pkg:composer/crawlora/sdk
 pkg:composer/crawlora/sofascore
 pkg:composer/crawlora/speedrun
@@ -68591,7 +68659,10 @@ pkg:composer/crawlora/tiktok
 pkg:composer/crawlora/vlr
 pkg:composer/crawlora/wallapop
 pkg:composer/crawlora/wattpad
+pkg:composer/crawlora/x
 pkg:composer/crawlora/xiaohongshu
+pkg:composer/crawlora/yahoo-finance
+pkg:composer/crawlora/yahoo-sports
 pkg:composer/crawlora/youtube
 pkg:composer/crawly/browser
 pkg:composer/crawly/captcha-breaker
@@ -68941,6 +69012,7 @@ pkg:composer/creativeduo/thin
 pkg:composer/creativefactoryrv/cartographer
 pkg:composer/creativefactoryrv/delera-api-client
 pkg:composer/creativefactoryrv/google-maps-geocoder
+pkg:composer/creativefactoryrv/openai-conversions-api
 pkg:composer/creativehabib/media-manager
 pkg:composer/creativehandles/blog-posts
 pkg:composer/creativehandles/building-blocks
@@ -69280,7 +69352,9 @@ pkg:composer/crediuspay/payment-gateway
 pkg:composer/credopay/paymentgateway
 pkg:composer/credorax/magento2-module-credorax
 pkg:composer/credova/credova-php
+pkg:composer/credpal/connect-php
 pkg:composer/credtec/laravel-friendships
+pkg:composer/credvault/post-analytics-php
 pkg:composer/credy/faker-estonia
 pkg:composer/credy/faker-latvia
 pkg:composer/credy/faker-lithuania
@@ -69525,6 +69599,9 @@ pkg:composer/criobot/laravel5-paypal-ipn
 pkg:composer/crip-laravel/filesys
 pkg:composer/crip/core
 pkg:composer/crip/usermanager
+pkg:composer/cripcha/cripcha-bundle
+pkg:composer/cripcha/cripcha-laravel
+pkg:composer/cripcha/cripcha-php
 pkg:composer/criq/effekt
 pkg:composer/criq/fatty
 pkg:composer/criq/fono
@@ -69803,6 +69880,9 @@ pkg:composer/crodrigues96/cart
 pkg:composer/crojasaragonez/light-service
 pkg:composer/crojasaragonez/utn-db
 pkg:composer/crom-org/openheinerss-sdk
+pkg:composer/crom/cli
+pkg:composer/crom/crom
+pkg:composer/crom/starter
 pkg:composer/cromero/composer-mr-patches-commit-lock
 pkg:composer/cromwell/git-spruce
 pkg:composer/cromwell/iso3166
@@ -69918,6 +69998,7 @@ pkg:composer/crossjoin/pre-mailer
 pkg:composer/crossknowledge/datatable-bundle
 pkg:composer/crossknowledge/devicedetect-bundle
 pkg:composer/crossknowledge/subconverter-bundle
+pkg:composer/crossly/crossly
 pkg:composer/crossmedia/fourallportal
 pkg:composer/crosspeak/wp-pest
 pkg:composer/crossriverbank/crossriver-php
@@ -70122,6 +70203,7 @@ pkg:composer/crustum/cakephp-ai
 pkg:composer/crustum/cakephp-attribute-resolver
 pkg:composer/crustum/cakephp-dev-console
 pkg:composer/crustum/cakephp-json-field
+pkg:composer/crustum/cakephp-mongo-odm
 pkg:composer/crustum/cakephp-queue
 pkg:composer/crustum/cakephp-scheduling
 pkg:composer/crustum/cakephp-skills
@@ -70129,7 +70211,10 @@ pkg:composer/crustum/debug-bar
 pkg:composer/crustum/essentia
 pkg:composer/crustum/explorator
 pkg:composer/crustum/ignis
+pkg:composer/crustum/inertia-cakephp
+pkg:composer/crustum/inertia-ui
 pkg:composer/crustum/inspector
+pkg:composer/crustum/investigator
 pkg:composer/crustum/json-schema
 pkg:composer/crustum/mcp
 pkg:composer/crustum/meta
@@ -70146,10 +70231,12 @@ pkg:composer/crustum/plugin-manifest
 pkg:composer/crustum/prompts
 pkg:composer/crustum/rhythm
 pkg:composer/crustum/saloon
+pkg:composer/crustum/scrutator
 pkg:composer/crustum/speculum
 pkg:composer/crustum/stimulus
 pkg:composer/crustum/structarmed-cakephp
 pkg:composer/crustum/tessera
+pkg:composer/crustum/viator
 pkg:composer/crutch/captcha-generator
 pkg:composer/crutch/clock-dev
 pkg:composer/crutch/clock-real
@@ -70365,6 +70452,8 @@ pkg:composer/cryptoweb/infoflot-api
 pkg:composer/cryptoweb/infoflot-laravel
 pkg:composer/cryptoworxx/cnovation-pay
 pkg:composer/cryptoworxx/oxid-cnovationpay
+pkg:composer/cryptpays/laravel
+pkg:composer/cryptpays/sdk-php
 pkg:composer/cryptr/cryptr-php
 pkg:composer/cryptunnel/cryptunnel
 pkg:composer/crypty-php/core
@@ -70819,6 +70908,7 @@ pkg:composer/ctigelaar/craft-recaptcha
 pkg:composer/ctl/laravelxmpp
 pkg:composer/ctl/laz
 pkg:composer/ctl/socialmapfavorites
+pkg:composer/ctlogs/ctlogs
 pkg:composer/ctlynl/weather
 pkg:composer/ctmaster/waf
 pkg:composer/ctocn/junit-laravel
@@ -70846,7 +70936,9 @@ pkg:composer/ctrl/console-helpers
 pkg:composer/ctrl/discourse
 pkg:composer/ctrl/discourse-sso
 pkg:composer/ctrlaltdylan/courier
+pkg:composer/ctrlguru/feather
 pkg:composer/ctrlwebinc/laravel-badgefactor2
+pkg:composer/ctrlwebinc/laravel-site-portrait
 pkg:composer/ctrlwebinc/nova-order-field
 pkg:composer/ctrlwebinc/security-headers-checker
 pkg:composer/ctrlwebinc/voyager-modals
@@ -70885,6 +70977,9 @@ pkg:composer/ctx/ctx
 pkg:composer/ctx/mcp-server
 pkg:composer/ctx/module-config-templates
 pkg:composer/ctx/module-research
+pkg:composer/ctxflow/otel
+pkg:composer/ctxflow/otel-prism
+pkg:composer/ctxflow/semconv
 pkg:composer/ctyun-faas/faas-sdk-php
 pkg:composer/ctyurk15/ajax-injections
 pkg:composer/ctyurk15/lightstone
@@ -70964,6 +71059,7 @@ pkg:composer/cubear/cwd_base_bootstrap
 pkg:composer/cubear/cwd_ckeditor5_plugins
 pkg:composer/cubear/cwd_claro
 pkg:composer/cubear/cwd_custom403
+pkg:composer/cubear/cwd_deploy_email
 pkg:composer/cubear/cwd_events
 pkg:composer/cubear/cwd_events_localist_pull
 pkg:composer/cubear/cwd_field_to_media
@@ -70983,6 +71079,7 @@ pkg:composer/cubekode/roadrunner-laravel
 pkg:composer/cubemage/paging-seal-bundle
 pkg:composer/cubemage/pdfjs-bundle
 pkg:composer/cubenl/silverstripe-validation
+pkg:composer/cubepath/cubepath-php-sdk
 pkg:composer/cubepay/cubepay-api-library
 pkg:composer/cubequence/crypto
 pkg:composer/cubequence/cubequence
@@ -71055,6 +71152,8 @@ pkg:composer/cubits/cubits-php
 pkg:composer/cubo-cms/asset
 pkg:composer/cubo-cms/cms
 pkg:composer/cubo3/img-thumb
+pkg:composer/cubrid/cubrid
+pkg:composer/cubrid/pdo_cubrid
 pkg:composer/cucarachas/psd2
 pkg:composer/cucarachas/tec-vies
 pkg:composer/cuculcan/core
@@ -71302,6 +71401,8 @@ pkg:composer/curly-deni/laravel-safety-broadcast
 pkg:composer/curly-deni/laravel-scopes
 pkg:composer/curly-deni/laravel-storage
 pkg:composer/curly-deni/laravel-tenancy
+pkg:composer/curly-message/lint
+pkg:composer/curly-message/parser
 pkg:composer/curly_sanders/carbon-normalizer
 pkg:composer/curlychoi/laravel-sitemap
 pkg:composer/curlymoustache/sanction
@@ -71383,6 +71484,7 @@ pkg:composer/custom-d/zon-storage
 pkg:composer/custom-graphics/custom-motorcycle-helmet-styles
 pkg:composer/custom-graphics/custom-skateboard-deck-sizes
 pkg:composer/custom-graphics/dirt-bike-graphics-fitment
+pkg:composer/custom-graphics/golf-cart-wraps
 pkg:composer/custom-hillel/december-package
 pkg:composer/custom-it/yii2-excel-report
 pkg:composer/custom-laravel-form-request/validator
@@ -71742,6 +71844,7 @@ pkg:composer/cy23/think-addons
 pkg:composer/cy23/think-image
 pkg:composer/cyamz/laravel-candy
 pkg:composer/cyan-framework/library
+pkg:composer/cyan-wings/laravel-jwt-auth
 pkg:composer/cyan-wings/qiniu-php-sdk
 pkg:composer/cyan0n/shrub
 pkg:composer/cyanide/hydrodactyl-themes
@@ -71916,6 +72019,7 @@ pkg:composer/cyberpunkcodes/laravel-extended-commands
 pkg:composer/cyberpunkcodes/laravel-flashmessages
 pkg:composer/cyberpunkcodes/laravel-menu-helper
 pkg:composer/cyberpunkcodes/laravel-moment-timezone
+pkg:composer/cyberrakshak/monitor
 pkg:composer/cyberrebell/api-mapping-layer-gen
 pkg:composer/cyberrebell/soft-ttl-cache-php
 pkg:composer/cyberrebell/teamspeak-client
@@ -72028,6 +72132,7 @@ pkg:composer/cycle/schema-builder
 pkg:composer/cycle/schema-migrations-generator
 pkg:composer/cycle/schema-provider
 pkg:composer/cycle/schema-renderer
+pkg:composer/cycle/testing
 pkg:composer/cycle/transaction
 pkg:composer/cyclear/game-bundle
 pkg:composer/cyclechain/sandboxer
@@ -72062,6 +72167,7 @@ pkg:composer/cydrickn/swoole-runtime
 pkg:composer/cydrickn/swoole-websocket-bundle
 pkg:composer/cydrickn/symfony-ddd-cqrs-es
 pkg:composer/cydrickn/thruway-swoole-transport
+pkg:composer/cyfrowe/sylius-nps-plugin
 pkg:composer/cygmris/think2h4ck-addons
 pkg:composer/cygnis/cy-couch-db
 pkg:composer/cygnite/array-manipulator
@@ -72095,6 +72201,7 @@ pkg:composer/cylab/php-bibtex
 pkg:composer/cylab/php-guacamole-api
 pkg:composer/cylab/php-libvirt
 pkg:composer/cylab/php-roc
+pkg:composer/cylab/php-scim-client
 pkg:composer/cylab/php-spark
 pkg:composer/cylab/system
 pkg:composer/cylancer/cy_content_statistics
@@ -72590,6 +72697,7 @@ pkg:composer/d3catalyst/exchangerate
 pkg:composer/d3catalyst/l4-geoip
 pkg:composer/d3creative/statamic-canary
 pkg:composer/d3creative/statamic-darkroom
+pkg:composer/d3creative/statamic-headcount
 pkg:composer/d3creative/statamic-popcorn
 pkg:composer/d3creative/statamic-sentinel
 pkg:composer/d3creative/statamic-tracer
@@ -72819,6 +72927,7 @@ pkg:composer/dacheng-php/yii2-swoole
 pkg:composer/dachiiii/validation
 pkg:composer/dachs/mail-auth
 pkg:composer/dack/wechat
+pkg:composer/dackou/bazi
 pkg:composer/dackou/captcha
 pkg:composer/dackou/http
 pkg:composer/dackou/json
@@ -73061,10 +73170,15 @@ pkg:composer/daijulong/laravel-roles
 pkg:composer/daijulong/laravel-sms
 pkg:composer/daijulong/painter
 pkg:composer/daijulong/sms
+pkg:composer/daika7ana/bookurier-php-sdk
+pkg:composer/daika7ana/cargus-php-sdk
 pkg:composer/daika7ana/dpd-php-sdk
+pkg:composer/daika7ana/dragonstar-php-sdk
 pkg:composer/daika7ana/ecolet-php-sdk
 pkg:composer/daika7ana/fancourier
+pkg:composer/daika7ana/fancourier-php-sdk
 pkg:composer/daika7ana/gls-shipping-api
+pkg:composer/daika7ana/innoship-php-sdk
 pkg:composer/daika7ana/laravel-model-cache
 pkg:composer/daika7ana/laravel-web2sms
 pkg:composer/daika7ana/mobilpay
@@ -73575,6 +73689,7 @@ pkg:composer/damoon/cito
 pkg:composer/damoongasht/smsir
 pkg:composer/damoonpro/laravel
 pkg:composer/damoonpro/laravel-tools
+pkg:composer/damoscky/ecommerce
 pkg:composer/dan-d-martin/logger-aware
 pkg:composer/dan-da/coinparams
 pkg:composer/dan-da/coinparams-bitwasp-addon
@@ -73966,6 +74081,7 @@ pkg:composer/danielcosta/php-dreamhost
 pkg:composer/danielcosta/redecard-ecommerce
 pkg:composer/danielcosta/tree
 pkg:composer/danielcoulbourne/verbs-sync
+pkg:composer/danielcristeaa/laravel-simple-surveys
 pkg:composer/danielcrt/pinata-laravel
 pkg:composer/danielcsgomes/eventbrite-api-connector
 pkg:composer/danielcsgomes/mailchimp-api-connector
@@ -74246,10 +74362,14 @@ pkg:composer/danilovl/menu-builder-bundle
 pkg:composer/danilovl/object-dto-mapper
 pkg:composer/danilovl/object-to-array-transform-bundle
 pkg:composer/danilovl/open-telemetry-bundle
+pkg:composer/danilovl/page-audit-bundle
 pkg:composer/danilovl/parameter-bundle
 pkg:composer/danilovl/permission-middleware-bundle
+pkg:composer/danilovl/phpstan-rules
 pkg:composer/danilovl/render-service-twig-extension-bundle
+pkg:composer/danilovl/scheduler-ui-bundle
 pkg:composer/danilovl/select-autocompleter-bundle
+pkg:composer/danilovl/sqids-bundle
 pkg:composer/danilovl/static-container-twig-extension-bundle
 pkg:composer/danilovl/symfony-console-input-validation
 pkg:composer/danilovl/translator-bundle
@@ -74935,6 +75055,7 @@ pkg:composer/darkroom/darkroom
 pkg:composer/darksaboteur/omnipay-firstdata-connect-ipn
 pkg:composer/darksaboteur/omnipay-nabtransact
 pkg:composer/darksandr/orchid-images
+pkg:composer/darkside/openid-connect-server
 pkg:composer/darksidepro/sylius-facebook-feed-plugin
 pkg:composer/darksidepro/sylius-gtm-plugin
 pkg:composer/darksky/darksky
@@ -74942,6 +75063,7 @@ pkg:composer/darkslight2/ai-request-monitoring
 pkg:composer/darkslight2/betsapi-sdk
 pkg:composer/darkslight2/route-doc
 pkg:composer/darksparrow/auxilium-schema-builder
+pkg:composer/darkspiritali-ai/onaynet-sdk
 pkg:composer/darkspock/just-query
 pkg:composer/darkstar/darkstar
 pkg:composer/darkstar/http
@@ -74990,6 +75112,7 @@ pkg:composer/darkwindcc/contract
 pkg:composer/darkwob/youtube-mp3-converter
 pkg:composer/darkwolf66/laravel-influxdb2
 pkg:composer/darkwood/darkwood
+pkg:composer/darkwood/darkwood-bundle
 pkg:composer/darkwood/flow
 pkg:composer/darkwood/ia-exception-bundle
 pkg:composer/darkwood/media-bundle
@@ -75033,6 +75156,7 @@ pkg:composer/darneta/gelf-php-tls
 pkg:composer/darneus/payu
 pkg:composer/darookee/pwnwedpassword-validator
 pkg:composer/darookee/shopware-boilerplate
+pkg:composer/darory/whatsapp
 pkg:composer/darovec/supervisor-manager
 pkg:composer/darovi/commander
 pkg:composer/darovi/laravel-gravatar
@@ -75194,7 +75318,9 @@ pkg:composer/darwinpricing/darwinpricing-client
 pkg:composer/darxide-pl/cakephp-filter
 pkg:composer/darya/framework
 pkg:composer/darya/smarty
+pkg:composer/daryl-peterson/librenms-device-backups
 pkg:composer/daryl-peterson/librenms-device-importer
+pkg:composer/daryl-peterson/librenms-device-path
 pkg:composer/daryl/php-aplayer
 pkg:composer/daryledesilva/markdown-to-mrkdwn-php
 pkg:composer/darylhoweidpal/l5-swagger
@@ -75242,6 +75368,7 @@ pkg:composer/dashcode/weather
 pkg:composer/dashed/dashed-ai
 pkg:composer/dashed/dashed-articles
 pkg:composer/dashed/dashed-claude
+pkg:composer/dashed/dashed-cookies
 pkg:composer/dashed/dashed-core
 pkg:composer/dashed/dashed-ecommerce-bol
 pkg:composer/dashed/dashed-ecommerce-channable
@@ -75415,6 +75542,7 @@ pkg:composer/data-export/csv-export
 pkg:composer/data-govt-nz/silverstripe-datajson
 pkg:composer/data-head/bydesign-seamless-auth
 pkg:composer/data-health/data-health
+pkg:composer/data-health/data-health-filament
 pkg:composer/data-lane/xbrl-xml2json
 pkg:composer/data-provider/example
 pkg:composer/data-table/kimsang
@@ -75454,8 +75582,23 @@ pkg:composer/databox/databox
 pkg:composer/databox/databox-php-sdk
 pkg:composer/databreakers/php-data-api-client
 pkg:composer/datachore/datachore
+pkg:composer/datacircle/anthropic-tools
+pkg:composer/datacircle/bedrock-tools
+pkg:composer/datacircle/datacircle-bundle
+pkg:composer/datacircle/filament
+pkg:composer/datacircle/gemini-php-tools
+pkg:composer/datacircle/laragent-tools
+pkg:composer/datacircle/laravel
+pkg:composer/datacircle/laravel-ai-tools
+pkg:composer/datacircle/laravel-boost
+pkg:composer/datacircle/laravel-mcp-tools
 pkg:composer/datacircle/llphant-tools
+pkg:composer/datacircle/logiscape-mcp-tools
+pkg:composer/datacircle/mcp-tools
 pkg:composer/datacircle/neuron-ai-toolkit
+pkg:composer/datacircle/openai-php-tools
+pkg:composer/datacircle/opgg-laravel-mcp-tools
+pkg:composer/datacircle/php-mcp-tools
 pkg:composer/datacircle/prism-tools
 pkg:composer/datacircle/symfony-ai-tools
 pkg:composer/dataclick/cielo-api-sdk
@@ -75573,6 +75716,7 @@ pkg:composer/datalumo/php-sdk
 pkg:composer/datamanagementinc/authorizenet
 pkg:composer/datametrik/gtm-datalayer-helper
 pkg:composer/datamincer/task-runner
+pkg:composer/datamints/analytics
 pkg:composer/datamints/datamints-forms-get-prefill
 pkg:composer/datamints/error_report
 pkg:composer/datamints/feuser
@@ -75881,6 +76025,7 @@ pkg:composer/datawell/ai
 pkg:composer/datawell/datawell
 pkg:composer/datawell/reports
 pkg:composer/datawell/tables
+pkg:composer/datawolves/cookieofficer
 pkg:composer/dataworksbi/open-loyalty-framework
 pkg:composer/dataworkstr/apiclient
 pkg:composer/dataworkstr/excel
@@ -75999,6 +76144,7 @@ pkg:composer/datlechin/oauth2-sepay
 pkg:composer/datlechin/sepay-php
 pkg:composer/datmachine/datmachine
 pkg:composer/datomatic/carta-del-docente
+pkg:composer/datomatic/color-helper
 pkg:composer/datomatic/db-opening-hours
 pkg:composer/datomatic/enum-helper
 pkg:composer/datomatic/filament-db-opening-hours
@@ -76010,6 +76156,8 @@ pkg:composer/datomatic/laravel-enum-helper
 pkg:composer/datomatic/laravel-enum-state-machine
 pkg:composer/datomatic/laravel-fatture-in-cloud
 pkg:composer/datomatic/laravel-hubspot-email-notification-channel
+pkg:composer/datomatic/laravel-log-mcp
+pkg:composer/datomatic/laravel-mcp-support
 pkg:composer/datomatic/laravel-prisma-bridge
 pkg:composer/datomatic/nova-charcounted-fields
 pkg:composer/datomatic/nova-detached-actions
@@ -76049,6 +76197,7 @@ pkg:composer/daun/laravel-latte
 pkg:composer/daun/laravel-uptime-ping
 pkg:composer/daun/processwire-image-placeholders
 pkg:composer/daun/statamic-asset-thumbnails
+pkg:composer/daun/statamic-bard-languages
 pkg:composer/daun/statamic-bard-mutators
 pkg:composer/daun/statamic-cache-directives
 pkg:composer/daun/statamic-embed-fieldtype
@@ -76060,6 +76209,7 @@ pkg:composer/daun/statamic-multisite-field
 pkg:composer/daun/statamic-mux
 pkg:composer/daun/statamic-original-filename
 pkg:composer/daun/statamic-placeholders
+pkg:composer/daun/statamic-tree-sync
 pkg:composer/daun/statamic-utils
 pkg:composer/daun/statamic-widget-collection-count
 pkg:composer/daun/template-engine-latte
@@ -76186,6 +76336,8 @@ pkg:composer/daverandom/shitwork
 pkg:composer/daverandom/www-admin-tools
 pkg:composer/daverdalas/laravel-post-deploy-commands
 pkg:composer/davereid/drupal-environment
+pkg:composer/davereid/drupal-gitlab-api-docs
+pkg:composer/davereid/drush-helper
 pkg:composer/daverichards00/diceroller
 pkg:composer/daverodal/medieval
 pkg:composer/daverodal/wargaming
@@ -76695,6 +76847,7 @@ pkg:composer/davinbao/laravel-log-viewer
 pkg:composer/davincho/tabulapdf-php-wrapper
 pkg:composer/davinder17s/turbo
 pkg:composer/davindisko/spektak-plugin
+pkg:composer/davingm/argon
 pkg:composer/davingm/laravel
 pkg:composer/davingm/laravel-devtools
 pkg:composer/davingm/laravel-runtime
@@ -76752,6 +76905,7 @@ pkg:composer/davix/module-admin-reindex
 pkg:composer/davix/module-autocoupon
 pkg:composer/davix/module-base
 pkg:composer/davix/module-editor-config
+pkg:composer/davixlabs/h2i-sdk
 pkg:composer/davjand/codecept-symphonycms-db
 pkg:composer/davmixcool/coinpayments
 pkg:composer/davmixcool/cryptman
@@ -76843,6 +76997,7 @@ pkg:composer/daworks/laravel-sens
 pkg:composer/daworks/ncloud-mailer-for-laravel5
 pkg:composer/daworks/ncloud-mailer-for-laravel6to8
 pkg:composer/daworks/ncloud-outbound-mailer-driver
+pkg:composer/daworks/simple-n-easy-notification-service
 pkg:composer/dawsompablo/digital-cep
 pkg:composer/dawson/amazon-ecs
 pkg:composer/dawson/tvdb
@@ -76882,6 +77037,7 @@ pkg:composer/day4/tree-view
 pkg:composer/day4code/magento-2-norwegian-language-pack
 pkg:composer/day4code/template-content-editor
 pkg:composer/dayal/light-php
+pkg:composer/dayal/php-page-router
 pkg:composer/dayanstef/flarum-ext-adsense
 pkg:composer/dayas-kr/broui
 pkg:composer/dayatfadila7/firebirdclassic
@@ -77126,6 +77282,7 @@ pkg:composer/dboho/oauth2-server-pdo
 pkg:composer/dboho/simple-database-api
 pkg:composer/dboho/slim3-rest-controller
 pkg:composer/dbonner/identifier
+pkg:composer/dboppch/contao-random-page
 pkg:composer/dborsatto/giantbomb-bundle
 pkg:composer/dborsatto/object-xml
 pkg:composer/dborsatto/php-giantbomb
@@ -77212,6 +77369,7 @@ pkg:composer/dbravoan/dbcms-admin-theme-termocms
 pkg:composer/dbravoan/dbcms-blocks-basic
 pkg:composer/dbravoan/dbcms-blocks-before-after
 pkg:composer/dbravoan/dbcms-blocks-charts
+pkg:composer/dbravoan/dbcms-blocks-scrollytelling
 pkg:composer/dbravoan/dbcms-core
 pkg:composer/dbravoan/dbcms-installer
 pkg:composer/dbravoan/dbcms-module-ads
@@ -77362,6 +77520,7 @@ pkg:composer/dc/sms_pswincom
 pkg:composer/dcabezas18/simple-management-proxies
 pkg:composer/dcabrejas/magento-rate-limit
 pkg:composer/dcai/curl
+pkg:composer/dcaidc/dcmarket
 pkg:composer/dcandido/code-sniffer
 pkg:composer/dcarbone/amber-hat
 pkg:composer/dcarbone/camel
@@ -77489,6 +77648,7 @@ pkg:composer/dcode-group/composer-git-hooks
 pkg:composer/dcode/utils
 pkg:composer/dcodegroup/activity-log
 pkg:composer/dcodegroup/bugsnag-laravel-mcp
+pkg:composer/dcodegroup/dcode-starter-kit
 pkg:composer/dcodegroup/fileman
 pkg:composer/dcodegroup/form-builder
 pkg:composer/dcodegroup/gantt
@@ -78132,6 +78292,10 @@ pkg:composer/debuss-a/flora
 pkg:composer/debuss-a/lapostesuivi
 pkg:composer/debuss-a/mtomsoapclient
 pkg:composer/debuss-a/piccolo
+pkg:composer/debuss-a/piccolo-container
+pkg:composer/debuss-a/piccolo-database
+pkg:composer/debuss-a/piccolo-framework
+pkg:composer/debuss-a/piccolo-opentelemetry
 pkg:composer/debuss-a/prestashop-autocompletion
 pkg:composer/debuss-a/problem-details
 pkg:composer/debuss-a/server-request-factory
@@ -78455,6 +78619,7 @@ pkg:composer/deepha/yii2-selectize-widget
 pkg:composer/deepha/yii2-usuario
 pkg:composer/deepika-meyan/import-customers
 pkg:composer/deepinglab/laravel7-apidoc-generator
+pkg:composer/deepl/deepl-php
 pkg:composer/deeplace/adminarchitect-localizer
 pkg:composer/deeplace/adminarchitect-menus
 pkg:composer/deeplace/adminarchitect-presentable
@@ -78532,6 +78697,7 @@ pkg:composer/defabr13k/laravel-cogs
 pkg:composer/default-089/sxgeo
 pkg:composer/default-value/akeneo-inline-edit-bundle
 pkg:composer/defbu/authenticator
+pkg:composer/defectivecode/database-uuids
 pkg:composer/defectivecode/faker-storage
 pkg:composer/defectivecode/laravel-recall
 pkg:composer/defectivecode/laravel-sqs-extended
@@ -78710,6 +78876,7 @@ pkg:composer/deifhelt/laravel-reports
 pkg:composer/deifhelt/windmill-laravel
 pkg:composer/deigon/firebase
 pkg:composer/deiloff-media/aapp
+pkg:composer/deimon/nette-recaptcha
 pkg:composer/deimon/sandbox-project
 pkg:composer/deimos/analytics
 pkg:composer/deimos/assets
@@ -78904,6 +79071,7 @@ pkg:composer/dekuan/vdata
 pkg:composer/dekyfin/easypdo
 pkg:composer/dekyfin/php-array-forms
 pkg:composer/del001/admin-ui-color-swap
+pkg:composer/del001/magento2-core
 pkg:composer/delacry/di
 pkg:composer/delagics/yii2-app-another
 pkg:composer/delagics/yii2-liqpay
@@ -79035,10 +79203,13 @@ pkg:composer/delgont/auth
 pkg:composer/delgont/core
 pkg:composer/delgont/laramomo
 pkg:composer/delgraf/module-autocopyright
+pkg:composer/delgraf/module-cart-item-image-fix
 pkg:composer/delgraf/module-customer-attributes-dashboard
+pkg:composer/delgraf/module-option-image-scope
 pkg:composer/delgraf/module-passkey-auth-popup
 pkg:composer/delgraf/module-passkey-auth-translations
 pkg:composer/delgraf/module-regioncode
+pkg:composer/delgraf/module-seo-html-sitemap-tree
 pkg:composer/delhombre/binary-converter
 pkg:composer/deli13/custom-form
 pkg:composer/deli13/loader
@@ -79120,6 +79291,7 @@ pkg:composer/deliverymatch/api-library
 pkg:composer/deliverymatch/pdk
 pkg:composer/deliverymatch/sdk
 pkg:composer/deliverynetwork/informers-client-php
+pkg:composer/delivrie/delivrie-php
 pkg:composer/dell/custom-installer
 pkg:composer/dell/yii2-stripe
 pkg:composer/dell14/formacao_php
@@ -79164,6 +79336,7 @@ pkg:composer/delphinmario/codepackage
 pkg:composer/delphinpro/dumper
 pkg:composer/delta-media/base
 pkg:composer/delta-media/niceimagename
+pkg:composer/delta-qa/vision
 pkg:composer/delta-reporter/phpunit-client
 pkg:composer/delta-solutions/mysqltools
 pkg:composer/delta-solutions/translations
@@ -79234,6 +79407,7 @@ pkg:composer/delvark/yii2-base-entity-system
 pkg:composer/delvark/yii2-db-toolkit
 pkg:composer/delvark/yii2-entity-acl
 pkg:composer/delvark/yii2-mass-event-layer
+pkg:composer/delvark/yii2-queue
 pkg:composer/delvark/yii2-rabbitmq
 pkg:composer/delvark/yii2-testkit
 pkg:composer/delvefore/laravel-packager-hermes
@@ -79450,7 +79624,18 @@ pkg:composer/dendrogram/dendrogram
 pkg:composer/dendude/otus-1-2-7
 pkg:composer/dendude/simple-date-helper
 pkg:composer/denept/auth
+pkg:composer/denetorus/galaxy-application
+pkg:composer/denetorus/galaxy-application-console
+pkg:composer/denetorus/galaxy-application-rest-api
+pkg:composer/denetorus/galaxy-date
+pkg:composer/denetorus/galaxy-db
+pkg:composer/denetorus/galaxy-db-migration
+pkg:composer/denetorus/galaxy-db-migration-postgres
+pkg:composer/denetorus/galaxy-http-client
+pkg:composer/denetorus/galaxy-logging
 pkg:composer/denetorus/galaxy-result
+pkg:composer/denetorus/galaxy-routing
+pkg:composer/denetorus/galaxy-validation
 pkg:composer/denfieldadv/laravel-paypal
 pkg:composer/deng/captcha
 pkg:composer/deng/phptojson
@@ -80166,9 +80351,11 @@ pkg:composer/deriszadeh/moadian-php-sdk
 pkg:composer/derjacques/laravel-pipedrive-notification-channel
 pkg:composer/derkekser/laravel-paladin
 pkg:composer/derkien/eight-bit-bundle
+pkg:composer/derkosmonaut/departments-contao
 pkg:composer/derkosmonaut/kern-contao
 pkg:composer/derkosmonaut/nightmode-contao
 pkg:composer/derkosmonaut/opentimes-contao
+pkg:composer/derkosmonaut/tourtimes-contao
 pkg:composer/derksarno/test
 pkg:composer/derky/sortablescaptcha
 pkg:composer/dermarios/nfse-govbr
@@ -80201,6 +80388,7 @@ pkg:composer/derrickob/laravel-nuxt-shadcn
 pkg:composer/derrickob/pricer
 pkg:composer/derrupi/kinodb
 pkg:composer/derry/phalcon-debugbar
+pkg:composer/derrytech/telegram-logger
 pkg:composer/dersam/laravel-multitenant
 pkg:composer/dersam/rt-php-lib
 pkg:composer/dersaun/fenix
@@ -80404,6 +80592,7 @@ pkg:composer/designmynight/laravel-oauth-introspect-middleware
 pkg:composer/designmynight/laravel-recursive-collection
 pkg:composer/designmynight/uk-public-holidays
 pkg:composer/designnbuy/dummy-pkg
+pkg:composer/designos/renderer-blade
 pkg:composer/designplug/illuminate
 pkg:composer/designplug/repository
 pkg:composer/designplug/repository-manager-bundle
@@ -80488,6 +80677,7 @@ pkg:composer/desolatormagno/authorize-php
 pkg:composer/desolatormagno/laravel-msg
 pkg:composer/desole/laravel-generate-request
 pkg:composer/desoto/eve-parser
+pkg:composer/despacho/despacho-php
 pkg:composer/despark/apidoc
 pkg:composer/despark/html-template-curator
 pkg:composer/despark/igni-contact-us
@@ -80536,6 +80726,7 @@ pkg:composer/destiny/hasher
 pkg:composer/destockage-habitat/sdk-php
 pkg:composer/destro/json-schema-form-bundle
 pkg:composer/destrofer/helper-library
+pkg:composer/destroking/user-roleright
 pkg:composer/destruidorpt/laravel-sqrl-auth
 pkg:composer/desttools/transmail
 pkg:composer/destyk/escore-api-php
@@ -80873,6 +81064,8 @@ pkg:composer/dev-wolk/apiato-documentation-generator-container-fork
 pkg:composer/dev-wolk/apiato-fork
 pkg:composer/dev1/notify-core
 pkg:composer/dev1/notify-laravel
+pkg:composer/dev1/pey-laravel
+pkg:composer/dev1/pey-php-sdk
 pkg:composer/dev1/whatspass
 pkg:composer/dev1191/filament-nepali-address
 pkg:composer/dev1191/laravel-bs-eloquent
@@ -80916,6 +81109,7 @@ pkg:composer/devability/laravel-fcm
 pkg:composer/devability/laravel-madeline-proto
 pkg:composer/devability/shoppingcart
 pkg:composer/devable/rectorphp-junit
+pkg:composer/devable/shopware6-maintenance-dns-bundle
 pkg:composer/devable/shopware6-sitemap-domain-filter
 pkg:composer/devaction-labs/filterable-package
 pkg:composer/devaction-labs/idempotency
@@ -81252,6 +81446,7 @@ pkg:composer/developerannur/belejar-php-composer-hello
 pkg:composer/developerawam/generate-migration
 pkg:composer/developerawam/livewire-datatable
 pkg:composer/developerawam/omni-central-auth
+pkg:composer/developerawam/wire-media
 pkg:composer/developerayo/fireblocks-laravel-sdk
 pkg:composer/developercielo/api-3.0-php
 pkg:composer/developerdino/smarty-lint
@@ -81763,6 +81958,9 @@ pkg:composer/devkai/craft-shopify-resource
 pkg:composer/devkale/helloworld
 pkg:composer/devkandil/notifire
 pkg:composer/devkang/git-webhooks
+pkg:composer/devkavod/mucrm-framework
+pkg:composer/devkavod/mucrm-installer
+pkg:composer/devkavod/mucrm-skeleton
 pkg:composer/devkea/laravel-mandrill-driver
 pkg:composer/devkeep/tools
 pkg:composer/devkeita/laraliff
@@ -81838,6 +82036,7 @@ pkg:composer/devlin/laravel-model-analyzer
 pkg:composer/devlin/myinfo-singpass-laravel
 pkg:composer/devlinkstudios/wp-service-container
 pkg:composer/devlion/converter-php-client
+pkg:composer/devlixar/optimax-laravel
 pkg:composer/devlob/tea
 pkg:composer/devlob/teodora
 pkg:composer/devloft/breathe
@@ -81952,6 +82151,7 @@ pkg:composer/devmonowar/free-widgets-for-elementor
 pkg:composer/devmonowar/general-slider
 pkg:composer/devmonowar/janitorix-media-audit
 pkg:composer/devmonowar/schedulelens-cron-viewer
+pkg:composer/devmount/kirby-updater
 pkg:composer/devmtm/nova-custom-views
 pkg:composer/devmuhammad/company-email-validator
 pkg:composer/devmustafa/yii2-amqp
@@ -83136,6 +83336,7 @@ pkg:composer/dhiraj/yii2-pagepiling
 pkg:composer/dhiraj/yii2-velocityjs
 pkg:composer/dhl-plugins/dhl-api-wrapper
 pkg:composer/dhl-poland/module-dhl
+pkg:composer/dhl-poland/module-hyva-dhl
 pkg:composer/dhl/lib-shipping-mx
 pkg:composer/dhl/module-carrier-ecom-us
 pkg:composer/dhl/module-carrier-paket
@@ -83438,6 +83639,7 @@ pkg:composer/diarmuidie/imagerack
 pkg:composer/diarmuidie/imagerack-kernel
 pkg:composer/diarmuidie/niceid
 pkg:composer/diarsa/laravel-where-like
+pkg:composer/diarsa/logview
 pkg:composer/diasbruno/stc-pages
 pkg:composer/diasbruno/stc-utils
 pkg:composer/diasfs/graphql-php-resolvers
