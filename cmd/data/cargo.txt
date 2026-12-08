@@ -1107,6 +1107,8 @@ pkg:cargo/aabel-identifier-rs
 pkg:cargo/aabel-multihash-rs
 pkg:cargo/aac
 pkg:cargo/aac-convert
+pkg:cargo/aac-decoder
+pkg:cargo/aac-decoder-symphonia
 pkg:cargo/aacc
 pkg:cargo/aacode
 pkg:cargo/aacode-rs
@@ -11379,6 +11381,8 @@ pkg:cargo/anyvalue-dataframe
 pkg:cargo/anyvec
 pkg:cargo/anyver
 pkg:cargo/anyversion
+pkg:cargo/anyvoice
+pkg:cargo/anyvoice-cli
 pkg:cargo/anyway
 pkg:cargo/anyways
 pkg:cargo/anywhere
@@ -80841,6 +80845,7 @@ pkg:cargo/docxdriver-monty-repl
 pkg:cargo/docxide-pdf
 pkg:cargo/docxide-template
 pkg:cargo/docxide-template-derive
+pkg:cargo/docxleaf
 pkg:cargo/docxml
 pkg:cargo/docxsidepdf
 pkg:cargo/docxtpl-cli
@@ -80897,6 +80902,7 @@ pkg:cargo/dodo-open
 pkg:cargo/dodo-v8x
 pkg:cargo/dodo-zh
 pkg:cargo/dodo_payments
+pkg:cargo/dodo_sui
 pkg:cargo/dodo_v8_valueserializer
 pkg:cargo/dodopayments
 pkg:cargo/dodopayments_rust
@@ -104362,6 +104368,8 @@ pkg:cargo/flawless-wasabi
 pkg:cargo/flawz
 pkg:cargo/flax
 pkg:cargo/flax-derive
+pkg:cargo/flay-cli
+pkg:cargo/flay-core
 pkg:cargo/flazsh
 pkg:cargo/flazsh-env
 pkg:cargo/flazsh-history
@@ -105080,6 +105088,8 @@ pkg:cargo/floem_vello_renderer
 pkg:cargo/floem_vger_renderer
 pkg:cargo/floexsoldev
 pkg:cargo/flog
+pkg:cargo/flog-cli
+pkg:cargo/flog-core
 pkg:cargo/flogging
 pkg:cargo/flogging_macros
 pkg:cargo/floki
@@ -105257,11 +105267,15 @@ pkg:cargo/flow-rs-wasm
 pkg:cargo/flow-runner
 pkg:cargo/flow-rust-sdk
 pkg:cargo/flow-server
+pkg:cargo/flow-span
+pkg:cargo/flow-start
 pkg:cargo/flow-sync
 pkg:cargo/flow-texpack
 pkg:cargo/flow-tmux
+pkg:cargo/flow-tool-protocol
 pkg:cargo/flow-toolkit
 pkg:cargo/flow-toolkit-macros
+pkg:cargo/flow-toolkit-rust
 pkg:cargo/flow-tracing
 pkg:cargo/flow-tru-ols
 pkg:cargo/flow-tui
@@ -105825,6 +105839,7 @@ pkg:cargo/fluidlite-sys
 pkg:cargo/fluids
 pkg:cargo/fluidsynth
 pkg:cargo/fluidsynth-ng
+pkg:cargo/fluidsynth-rs
 pkg:cargo/fluix
 pkg:cargo/fluke
 pkg:cargo/fluke-buffet
@@ -113938,6 +113953,20 @@ pkg:cargo/gegit
 pkg:cargo/gegl
 pkg:cargo/gegl-sys
 pkg:cargo/geiger
+pkg:cargo/geirs
+pkg:cargo/geirs-config
+pkg:cargo/geirs-core
+pkg:cargo/geirs-lang-go
+pkg:cargo/geirs-lang-java
+pkg:cargo/geirs-lang-kotlin
+pkg:cargo/geirs-lang-python
+pkg:cargo/geirs-lang-rust
+pkg:cargo/geirs-lang-swift
+pkg:cargo/geirs-lang-typescript
+pkg:cargo/geirs-normalize
+pkg:cargo/geirs-openapi
+pkg:cargo/geirs-plugin
+pkg:cargo/geirs-registry
 pkg:cargo/geiserx_tailscale
 pkg:cargo/geiserx_ts_array256
 pkg:cargo/geiserx_ts_bart
@@ -114590,7 +114619,9 @@ pkg:cargo/genet
 pkg:cargo/genet-abi
 pkg:cargo/genet-browsing
 pkg:cargo/genet-compositor
+pkg:cargo/genet-cue
 pkg:cargo/genet-document-resources
+pkg:cargo/genet-documents
 pkg:cargo/genet-essl
 pkg:cargo/genet-events
 pkg:cargo/genet-extract
@@ -114604,6 +114635,7 @@ pkg:cargo/genet-presenter
 pkg:cargo/genet-probe
 pkg:cargo/genet-render
 pkg:cargo/genet-runtime
+pkg:cargo/genet-scripted
 pkg:cargo/genet-scripted-dom
 pkg:cargo/genet-sdk
 pkg:cargo/genet-sri
@@ -114905,6 +114937,8 @@ pkg:cargo/gentooplz
 pkg:cargo/gentrix
 pkg:cargo/gents
 pkg:cargo/gents_derives
+pkg:cargo/genui-ffi
+pkg:cargo/genui-lang
 pkg:cargo/genum
 pkg:cargo/genum-macro
 pkg:cargo/genv
@@ -115316,6 +115350,7 @@ pkg:cargo/geotiff-writer
 pkg:cargo/geotiles
 pkg:cargo/geotiles-core
 pkg:cargo/geotime
+pkg:cargo/geotini
 pkg:cargo/geotop
 pkg:cargo/geotrace
 pkg:cargo/geotrace-sdk
@@ -126031,6 +126066,7 @@ pkg:cargo/guit
 pkg:cargo/guitar
 pkg:cargo/guitar-riff
 pkg:cargo/guitar-tab-generator
+pkg:cargo/guitar-tabs
 pkg:cargo/guitarpro
 pkg:cargo/guitite
 pkg:cargo/guitite-derive
@@ -129409,6 +129445,8 @@ pkg:cargo/hdf5-pure-rust-derive
 pkg:cargo/hdf5-pure-space
 pkg:cargo/hdf5-reader
 pkg:cargo/hdf5-rs
+pkg:cargo/hdf5-rt
+pkg:cargo/hdf5-rt-types
 pkg:cargo/hdf5-rust
 pkg:cargo/hdf5-src
 pkg:cargo/hdf5-sys
@@ -135866,6 +135904,7 @@ pkg:cargo/hundred-doors
 pkg:cargo/hundredxprompt
 pkg:cargo/hungarian
 pkg:cargo/hungerdb
+pkg:cargo/hunimal
 pkg:cargo/huniq
 pkg:cargo/hunk
 pkg:cargo/hunkdiff
@@ -135948,6 +135987,7 @@ pkg:cargo/hush-telemetry
 pkg:cargo/hush-vani
 pkg:cargo/hushcrumbs
 pkg:cargo/hushed_panic
+pkg:cargo/hushencrypt
 pkg:cargo/hushid
 pkg:cargo/hushjack
 pkg:cargo/hushjot
@@ -136847,6 +136887,9 @@ pkg:cargo/hypercore_schema
 pkg:cargo/hypercounter
 pkg:cargo/hypercpu
 pkg:cargo/hypercube
+pkg:cargo/hypercurl
+pkg:cargo/hypercurl-proto
+pkg:cargo/hypercurl-types
 pkg:cargo/hypercurve
 pkg:cargo/hypercutter
 pkg:cargo/hyperdav
@@ -137467,6 +137510,7 @@ pkg:cargo/hyprwire-protocols-sessiond
 pkg:cargo/hyprwire-rs
 pkg:cargo/hyprwire-scanner
 pkg:cargo/hypryaml
+pkg:cargo/hyprzero-rudiment-sdk
 pkg:cargo/hypsora
 pkg:cargo/hypsora-core
 pkg:cargo/hypsora-terrain
@@ -144489,6 +144533,7 @@ pkg:cargo/iris-btr
 pkg:cargo/iris-chat
 pkg:cargo/iris-chat-protocol
 pkg:cargo/iris-cli
+pkg:cargo/iris-client-rs
 pkg:cargo/iris-cmd
 pkg:cargo/iris-converters
 pkg:cargo/iris-core
@@ -144525,6 +144570,16 @@ pkg:cargo/iris-rgb
 pkg:cargo/iris-runtime
 pkg:cargo/iris-screenshot
 pkg:cargo/iris-sfc
+pkg:cargo/iris-shared-envutil
+pkg:cargo/iris-shared-gotext
+pkg:cargo/iris-shared-h3
+pkg:cargo/iris-shared-healthprobe
+pkg:cargo/iris-shared-httputil
+pkg:cargo/iris-shared-jsonv
+pkg:cargo/iris-shared-kakaoformat
+pkg:cargo/iris-shared-logging
+pkg:cargo/iris-shared-sqlitedb
+pkg:cargo/iris-shared-workercontract
 pkg:cargo/iris-sis
 pkg:cargo/iris-source
 pkg:cargo/iris-trust
@@ -144577,6 +144632,8 @@ pkg:cargo/irmf-slicer
 pkg:cargo/irmf-slicer-cli
 pkg:cargo/irmin
 pkg:cargo/irmin_rs
+pkg:cargo/irnoti
+pkg:cargo/irnoti-sms
 pkg:cargo/iro
 pkg:cargo/iro-cli
 pkg:cargo/iro-cuda-ffi
@@ -149451,6 +149508,7 @@ pkg:cargo/json2dir
 pkg:cargo/json2excel
 pkg:cargo/json2file
 pkg:cargo/json2hcl
+pkg:cargo/json2kvd
 pkg:cargo/json2lua
 pkg:cargo/json2markdown
 pkg:cargo/json2md
@@ -149598,6 +149656,8 @@ pkg:cargo/jsonapi_core_validation
 pkg:cargo/jsonapi_deserialize
 pkg:cargo/jsonapi_deserialize_derive
 pkg:cargo/jsonapi_http
+pkg:cargo/jsonapi_openapi
+pkg:cargo/jsonapi_openapi_derive
 pkg:cargo/jsonapis
 pkg:cargo/jsonata
 pkg:cargo/jsonata-core
@@ -149684,6 +149744,8 @@ pkg:cargo/jsonlogic-fast
 pkg:cargo/jsonlogic-rs
 pkg:cargo/jsonlrpc
 pkg:cargo/jsonlrpc_mio
+pkg:cargo/jsonlscan
+pkg:cargo/jsonlscan-cli
 pkg:cargo/jsonm
 pkg:cargo/jsonm-bugfixed
 pkg:cargo/jsonmap
@@ -149810,6 +149872,7 @@ pkg:cargo/jsonschema-codegen
 pkg:cargo/jsonschema-codegen-cli
 pkg:cargo/jsonschema-explain
 pkg:cargo/jsonschema-for-toml
+pkg:cargo/jsonschema-graph
 pkg:cargo/jsonschema-lua
 pkg:cargo/jsonschema-luau
 pkg:cargo/jsonschema-macros
@@ -154758,6 +154821,7 @@ pkg:cargo/khive-pack-knowledge
 pkg:cargo/khive-pack-memory
 pkg:cargo/khive-pack-moodboard
 pkg:cargo/khive-pack-operation
+pkg:cargo/khive-pack-projects
 pkg:cargo/khive-pack-schedule
 pkg:cargo/khive-pack-session
 pkg:cargo/khive-pack-telemetry
@@ -154946,6 +155010,7 @@ pkg:cargo/kik
 pkg:cargo/kik_sync_service
 pkg:cargo/kika
 pkg:cargo/kiki
+pkg:cargo/kiki-crab
 pkg:cargo/kiki-desktop-announcer
 pkg:cargo/kiki-sassy-desktop-announcer
 pkg:cargo/kikiutils
@@ -217212,6 +217277,8 @@ pkg:cargo/oui
 pkg:cargo/oui-data
 pkg:cargo/ouija
 pkg:cargo/oukraina
+pkg:cargo/ounce
+pkg:cargo/ounce-cli
 pkg:cargo/ounce-core
 pkg:cargo/ounce-nce
 pkg:cargo/ounce-recompiler
@@ -217263,6 +217330,9 @@ pkg:cargo/outbox-kit
 pkg:cargo/outbox-machines
 pkg:cargo/outbox-pattern-processor
 pkg:cargo/outbox-postgres
+pkg:cargo/outbox-publisher
+pkg:cargo/outbox-publisher-derive
+pkg:cargo/outbox-publisher-sqlx
 pkg:cargo/outbox-redis
 pkg:cargo/outbox-relay
 pkg:cargo/outcome
@@ -227599,6 +227669,7 @@ pkg:cargo/pi-recipe-check
 pkg:cargo/pi-rpc
 pkg:cargo/pi-rpc-rs
 pkg:cargo/pi-rs
+pkg:cargo/pi-rust-outline
 pkg:cargo/pi-rusty
 pkg:cargo/pi-search
 pkg:cargo/pi-setup-system
@@ -227793,6 +227864,7 @@ pkg:cargo/pib-service-inventory
 pkg:cargo/pib-service-inventory-db
 pkg:cargo/pib-service-test-utils
 pkg:cargo/pib-studio
+pkg:cargo/pib-studio-i18n
 pkg:cargo/pib-viewer
 pkg:cargo/pibaf
 pkg:cargo/pibench-parser
@@ -234513,6 +234585,9 @@ pkg:cargo/pqready
 pkg:cargo/pqrl
 pkg:cargo/pqrp
 pkg:cargo/pqrs
+pkg:cargo/pqsb
+pkg:cargo/pqsb-cli
+pkg:cargo/pqsb-script
 pkg:cargo/pqsg
 pkg:cargo/pqsh
 pkg:cargo/pqsign
@@ -234664,6 +234739,10 @@ pkg:cargo/prange2
 pkg:cargo/prani
 pkg:cargo/pranshulsoni-flowwatch
 pkg:cargo/prap
+pkg:cargo/prasasti
+pkg:cargo/prasasti-cli
+pkg:cargo/prasasti-pdf
+pkg:cargo/prasasti-txt
 pkg:cargo/prashant_art
 pkg:cargo/prat
 pkg:cargo/prat-clock
@@ -234849,6 +234928,7 @@ pkg:cargo/pre-rfc3243-libtw2-snapshot
 pkg:cargo/pre-rfc3243-libtw2-warn
 pkg:cargo/pre_hf
 pkg:cargo/preach
+pkg:cargo/preader
 pkg:cargo/prealloc
 pkg:cargo/prealloc_impl
 pkg:cargo/prealloc_ref_vec
@@ -235246,6 +235326,7 @@ pkg:cargo/presser
 pkg:cargo/pressjet
 pkg:cargo/pressjet-engine
 pkg:cargo/pressjet-html
+pkg:cargo/pressjet-pades
 pkg:cargo/pressprotocol-rs
 pkg:cargo/pressure
 pkg:cargo/pressure-measurement
@@ -235416,6 +235497,7 @@ pkg:cargo/prettyterm
 pkg:cargo/prettythanks
 pkg:cargo/prettytty
 pkg:cargo/pretzel
+pkg:cargo/prev
 pkg:cargo/prev-iter
 pkg:cargo/prevail
 pkg:cargo/prevayler-rs
@@ -235429,6 +235511,7 @@ pkg:cargo/preview-pdf
 pkg:cargo/preview-rs
 pkg:cargo/previewer
 pkg:cargo/previewfox
+pkg:cargo/previewslug
 pkg:cargo/previous
 pkg:cargo/previously-on
 pkg:cargo/previuwu
@@ -236602,6 +236685,7 @@ pkg:cargo/procfs2
 pkg:cargo/procfs2-macros
 pkg:cargo/procfsps
 pkg:cargo/procgen
+pkg:cargo/procgraph
 pkg:cargo/prochist-cli
 pkg:cargo/prochist-core
 pkg:cargo/prochist-gui
@@ -237068,6 +237152,7 @@ pkg:cargo/projectx-client
 pkg:cargo/projekt
 pkg:cargo/projets-indexer
 pkg:cargo/projfs
+pkg:cargo/projfs-rs
 pkg:cargo/projfs-sys
 pkg:cargo/projgeom-rs
 pkg:cargo/projj
@@ -237654,6 +237739,7 @@ pkg:cargo/prosia-extensions
 pkg:cargo/prosody
 pkg:cargo/prosody-macros
 pkg:cargo/prosopo-ja4
+pkg:cargo/prosopon
 pkg:cargo/prospect
 pkg:cargo/prospector
 pkg:cargo/prospicio
@@ -238501,6 +238587,8 @@ pkg:cargo/proxrs
 pkg:cargo/proxus
 pkg:cargo/proxy
 pkg:cargo/proxy-addr
+pkg:cargo/proxy-attest
+pkg:cargo/proxy-core
 pkg:cargo/proxy-dll
 pkg:cargo/proxy-enum
 pkg:cargo/proxy-header
@@ -255735,6 +255823,7 @@ pkg:cargo/ribboncurls
 pkg:cargo/ribboncurls-cli
 pkg:cargo/ribboned
 pkg:cargo/ribbons
+pkg:cargo/ribcage
 pkg:cargo/ribergshamra
 pkg:cargo/ribergshamra-c14n
 pkg:cargo/ribergshamra-core
@@ -256773,6 +256862,7 @@ pkg:cargo/rind-aws-lc-rs
 pkg:cargo/rind-digest
 pkg:cargo/rind-dimpl
 pkg:cargo/rind-jsonwebtoken
+pkg:cargo/rind-kem
 pkg:cargo/rind-object-store
 pkg:cargo/rind-openmls
 pkg:cargo/rind-rand-core
@@ -257457,10 +257547,19 @@ pkg:cargo/ristretto_classloader
 pkg:cargo/ristretto_cli
 pkg:cargo/ristretto_gc
 pkg:cargo/ristretto_intrinsics
+pkg:cargo/ristretto_jar
 pkg:cargo/ristretto_java
 pkg:cargo/ristretto_javac
+pkg:cargo/ristretto_javadoc
+pkg:cargo/ristretto_javap
+pkg:cargo/ristretto_jdb
+pkg:cargo/ristretto_jdeps
+pkg:cargo/ristretto_jfr
 pkg:cargo/ristretto_jimage
 pkg:cargo/ristretto_jit
+pkg:cargo/ristretto_jlink
+pkg:cargo/ristretto_jmod
+pkg:cargo/ristretto_jshell
 pkg:cargo/ristretto_macros
 pkg:cargo/ristretto_pom
 pkg:cargo/ristretto_resolver
@@ -328232,6 +328331,7 @@ pkg:cargo/tsumiki-pem
 pkg:cargo/tsumiki-pkcs
 pkg:cargo/tsumiki-pkix-types
 pkg:cargo/tsumiki-x509
+pkg:cargo/tsumugi
 pkg:cargo/tsumugiritoki
 pkg:cargo/tsumugu
 pkg:cargo/tsumugu-net
@@ -328243,6 +328343,12 @@ pkg:cargo/tsunagu
 pkg:cargo/tsunami
 pkg:cargo/tsunami_simulation
 pkg:cargo/tsundere
+pkg:cargo/tsundere-builtins
+pkg:cargo/tsundere-compiler
+pkg:cargo/tsundere-core
+pkg:cargo/tsundere-jit
+pkg:cargo/tsundere-regexp
+pkg:cargo/tsundere-vm
 pkg:cargo/tsur
 pkg:cargo/tsurara-backend
 pkg:cargo/tsurara-client
@@ -330138,11 +330244,15 @@ pkg:cargo/tweener
 pkg:cargo/tweep
 pkg:cargo/tweeq-core
 pkg:cargo/tweeq-egui
+pkg:cargo/tweeq-gpui
+pkg:cargo/tweeq-slint
+pkg:cargo/tweeq-slint-build
 pkg:cargo/tweet
 pkg:cargo/tweet-archive-to-markdown
 pkg:cargo/tweet-memo
 pkg:cargo/tweet-scraper
 pkg:cargo/tweet2media
+pkg:cargo/tweetctl
 pkg:cargo/tweetnacl
 pkg:cargo/tweetnacl-rs
 pkg:cargo/tweetnacl-rs-near
@@ -330172,6 +330282,8 @@ pkg:cargo/twelvepool
 pkg:cargo/twemoji-assets
 pkg:cargo/twemoji-rs
 pkg:cargo/twenty
+pkg:cargo/twenty-cli
+pkg:cargo/twenty-core
 pkg:cargo/twenty-first
 pkg:cargo/twenty-minutes
 pkg:cargo/twenty-one-dares
@@ -332181,6 +332293,12 @@ pkg:cargo/udgraph
 pkg:cargo/udgraph-projectivize
 pkg:cargo/udi
 pkg:cargo/udi-decoder-client
+pkg:cargo/udibo-http-error
+pkg:cargo/udibo-oauth2
+pkg:cargo/udibo-oauth2-axum
+pkg:cargo/udibo-oauth2-cli
+pkg:cargo/udibo-oauth2-identity
+pkg:cargo/udibo-oauth2-testing
 pkg:cargo/udict
 pkg:cargo/udif
 pkg:cargo/udiffx
@@ -338196,6 +338314,9 @@ pkg:cargo/vaeljs-node-core
 pkg:cargo/vaeljs-npm
 pkg:cargo/vaeljs-remote
 pkg:cargo/vaeljs-std
+pkg:cargo/vaelx-laravel-config
+pkg:cargo/vaelx-laravel-dbapi
+pkg:cargo/vaelx-laravel-resilience
 pkg:cargo/vaers_lib
 pkg:cargo/vagabond
 pkg:cargo/vagus
@@ -362243,6 +362364,7 @@ pkg:cargo/zhi_enum
 pkg:cargo/zhi_enum_derive
 pkg:cargo/zhibo
 pkg:cargo/zhifeng_impl_barnes_hut_tree
+pkg:cargo/zhihu
 pkg:cargo/zhihu-cli
 pkg:cargo/zhihu-link
 pkg:cargo/zhihu_sign
@@ -364002,6 +364124,7 @@ pkg:cargo/zpm
 pkg:cargo/zpng
 pkg:cargo/zpoint
 pkg:cargo/zpowergraph
+pkg:cargo/zpq-blake2-160
 pkg:cargo/zpq-sha2-160
 pkg:cargo/zpres
 pkg:cargo/zproto
@@ -364538,6 +364661,7 @@ pkg:cargo/zwire-core
 pkg:cargo/zwire-derive
 pkg:cargo/zwire-host
 pkg:cargo/zwire-protocol
+pkg:cargo/zwire-serde
 pkg:cargo/zwire-tx
 pkg:cargo/zwire-wasm
 pkg:cargo/zwnbsp
