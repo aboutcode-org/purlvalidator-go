@@ -2238,7 +2238,9 @@ pkg:cargo/acop-cli
 pkg:cargo/acop-codex
 pkg:cargo/acop-copilot
 pkg:cargo/acop-cursor
+pkg:cargo/acop-devin
 pkg:cargo/acop-dsh
+pkg:cargo/acop-factory
 pkg:cargo/acop-hermes
 pkg:cargo/acop-kilo-code
 pkg:cargo/acop-kimi-code
@@ -6239,6 +6241,7 @@ pkg:cargo/ai2070-net
 pkg:cargo/ai2070-net-sdk
 pkg:cargo/ai21
 pkg:cargo/ai3-lib
+pkg:cargo/ai48code
 pkg:cargo/ai4os-ch1
 pkg:cargo/ai4os-sbi
 pkg:cargo/ai4os-sbi-ch1
@@ -6322,6 +6325,7 @@ pkg:cargo/aicent-stack
 pkg:cargo/aichain
 pkg:cargo/aichangelog
 pkg:cargo/aichat
+pkg:cargo/aichat-lg
 pkg:cargo/aichat-search
 pkg:cargo/aicheck
 pkg:cargo/aicli
@@ -6685,6 +6689,12 @@ pkg:cargo/aimem-mcp
 pkg:cargo/aimemo
 pkg:cargo/aimemoryengine
 pkg:cargo/aimer
+pkg:cargo/aimer_accessibility
+pkg:cargo/aimer_alloc
+pkg:cargo/aimer_color
+pkg:cargo/aimer_data_view
+pkg:cargo/aimer_device
+pkg:cargo/aimer_ffi_utils
 pkg:cargo/aimetadatacleaner-url-tools
 pkg:cargo/aimgr
 pkg:cargo/aiml_ported
@@ -7000,8 +7010,13 @@ pkg:cargo/airframe_sqlite
 pkg:cargo/airframe_tabular
 pkg:cargo/airframe_winreg
 pkg:cargo/airframe_wire
+pkg:cargo/airfrog
 pkg:cargo/airfrog-bin
+pkg:cargo/airfrog-cli
+pkg:cargo/airfrog-client
 pkg:cargo/airfrog-core
+pkg:cargo/airfrog-ext-api
+pkg:cargo/airfrog-fake
 pkg:cargo/airfrog-rpc
 pkg:cargo/airfrog-swd
 pkg:cargo/airfrog-util
@@ -7050,6 +7065,7 @@ pkg:cargo/airlabs-client
 pkg:cargo/airlang
 pkg:cargo/airlang_bin
 pkg:cargo/airlang_ext
+pkg:cargo/airlang_syntax
 pkg:cargo/airline
 pkg:cargo/airline-macros
 pkg:cargo/airline_demo
@@ -7135,6 +7151,7 @@ pkg:cargo/airx-transport
 pkg:cargo/airy
 pkg:cargo/ais
 pkg:cargo/ais-bbm
+pkg:cargo/ais-webmcp
 pkg:cargo/ais_asm
 pkg:cargo/ais_message
 pkg:cargo/ais_sixbit
@@ -65991,6 +66008,7 @@ pkg:cargo/cpc-bip39
 pkg:cargo/cpc_logger
 pkg:cargo/cpca
 pkg:cargo/cpcalendars
+pkg:cargo/cpcat
 pkg:cargo/cpchain-rust-sdk
 pkg:cargo/cpclib
 pkg:cargo/cpclib-asm
@@ -66072,6 +66090,9 @@ pkg:cargo/cpfinder
 pkg:cargo/cpg
 pkg:cargo/cpg-bio
 pkg:cargo/cpg-rs
+pkg:cargo/cpgisle
+pkg:cargo/cpgisle-core
+pkg:cargo/cpgisle-io
 pkg:cargo/cph
 pkg:cargo/cphd
 pkg:cargo/cphd_rs
@@ -66266,6 +66287,7 @@ pkg:cargo/cpufish-sys
 pkg:cargo/cpufreq
 pkg:cargo/cpufreq_lib
 pkg:cargo/cpui
+pkg:cargo/cpui-desktop
 pkg:cargo/cpui-ghostty
 pkg:cargo/cpui-icons
 pkg:cargo/cpui-motion
@@ -95418,6 +95440,10 @@ pkg:cargo/ethtool
 pkg:cargo/ethtool-xujunjie
 pkg:cargo/ethtool_sys
 pkg:cargo/ethylene
+pkg:cargo/etiage
+pkg:cargo/etiage-coeur
+pkg:cargo/etiage-serveur
+pkg:cargo/etiage-sondes
 pkg:cargo/etiles
 pkg:cargo/etiles-cli
 pkg:cargo/etiles-core
@@ -140928,6 +140954,7 @@ pkg:cargo/ifc-lite-ffi
 pkg:cargo/ifc-lite-geometry
 pkg:cargo/ifc-lite-geometry-cat
 pkg:cargo/ifc-lite-geometry-runtime
+pkg:cargo/ifc-lite-ifcx-kernel
 pkg:cargo/ifc-lite-landxml
 pkg:cargo/ifc-lite-processing
 pkg:cargo/ifc-lite-wasm
@@ -140996,6 +141023,37 @@ pkg:cargo/ifoam
 pkg:cargo/ifop
 pkg:cargo/iforgor
 pkg:cargo/ifpaclient
+pkg:cargo/ifpdf
+pkg:cargo/ifpdf-blend
+pkg:cargo/ifpdf-color
+pkg:cargo/ifpdf-conform
+pkg:cargo/ifpdf-content
+pkg:cargo/ifpdf-cos
+pkg:cargo/ifpdf-downsample
+pkg:cargo/ifpdf-draw
+pkg:cargo/ifpdf-flatten
+pkg:cargo/ifpdf-font
+pkg:cargo/ifpdf-freetype
+pkg:cargo/ifpdf-host
+pkg:cargo/ifpdf-icc
+pkg:cargo/ifpdf-image
+pkg:cargo/ifpdf-info
+pkg:cargo/ifpdf-inks
+pkg:cargo/ifpdf-jpeg
+pkg:cargo/ifpdf-jpx
+pkg:cargo/ifpdf-model
+pkg:cargo/ifpdf-output-intent
+pkg:cargo/ifpdf-pdfa
+pkg:cargo/ifpdf-pdfx
+pkg:cargo/ifpdf-plates
+pkg:cargo/ifpdf-preview
+pkg:cargo/ifpdf-raster
+pkg:cargo/ifpdf-render
+pkg:cargo/ifpdf-separate
+pkg:cargo/ifpdf-text-paths
+pkg:cargo/ifpdf-transform
+pkg:cargo/ifpdf-version
+pkg:cargo/ifpdf-xmp
 pkg:cargo/ifpeek
 pkg:cargo/iframe
 pkg:cargo/iframe-traffic-counter
@@ -151252,6 +151310,7 @@ pkg:cargo/jtag_idcode
 pkg:cargo/jtagdap
 pkg:cargo/jtagice_mkii
 pkg:cargo/jtail
+pkg:cargo/jtanukison
 pkg:cargo/jtar
 pkg:cargo/jtc-utils
 pkg:cargo/jtd
@@ -172572,6 +172631,8 @@ pkg:cargo/lns-guest-contract
 pkg:cargo/lns-host
 pkg:cargo/lns-host-contract
 pkg:cargo/lns-image
+pkg:cargo/lns-image-cache
+pkg:cargo/lns-image-contract
 pkg:cargo/lns-init
 pkg:cargo/lns-log
 pkg:cargo/lns-microvm
@@ -211898,6 +211959,7 @@ pkg:cargo/ollama-oxide
 pkg:cargo/ollama-proxy
 pkg:cargo/ollama-proxy-rs
 pkg:cargo/ollama-rest
+pkg:cargo/ollama-router
 pkg:cargo/ollama-rs
 pkg:cargo/ollama-rs-macros
 pkg:cargo/ollama-rs-mangle-fork
@@ -211931,6 +211993,7 @@ pkg:cargo/olly
 pkg:cargo/olm-rs
 pkg:cargo/olm-sys
 pkg:cargo/olog
+pkg:cargo/olostep
 pkg:cargo/olotin1
 pkg:cargo/olotin2
 pkg:cargo/olpat
@@ -213508,6 +213571,8 @@ pkg:cargo/opcda-bridge-proto
 pkg:cargo/opcode
 pkg:cargo/opcode-macros
 pkg:cargo/opcode-registry
+pkg:cargo/opcs
+pkg:cargo/opcs-cli
 pkg:cargo/opcua
 pkg:cargo/opcua-certificate-creator
 pkg:cargo/opcua-client
@@ -214322,6 +214387,7 @@ pkg:cargo/opencmd
 pkg:cargo/opencobot
 pkg:cargo/opencode
 pkg:cargo/opencode-agency
+pkg:cargo/opencode-ai
 pkg:cargo/opencode-client-sdk
 pkg:cargo/opencode-cloud
 pkg:cargo/opencode-cloud-core
@@ -214549,6 +214615,7 @@ pkg:cargo/opendal_obs
 pkg:cargo/opendal_std_fs
 pkg:cargo/opendal_tokio_fs
 pkg:cargo/opendaq
+pkg:cargo/opendaq-module
 pkg:cargo/opendart
 pkg:cargo/opendash
 pkg:cargo/opendata-buffer
@@ -214627,6 +214694,7 @@ pkg:cargo/openehr
 pkg:cargo/openehr-adl
 pkg:cargo/openehr-am
 pkg:cargo/openehr-base
+pkg:cargo/openehr-cds
 pkg:cargo/openehr-federation
 pkg:cargo/openehr-its
 pkg:cargo/openehr-lang
@@ -214637,6 +214705,7 @@ pkg:cargo/openehr-mssql
 pkg:cargo/openehr-mysql
 pkg:cargo/openehr-oracle
 pkg:cargo/openehr-postgresql
+pkg:cargo/openehr-proc
 pkg:cargo/openehr-query
 pkg:cargo/openehr-rm
 pkg:cargo/openehr-rs
@@ -214778,6 +214847,7 @@ pkg:cargo/opengrep
 pkg:cargo/opengrid-columns
 pkg:cargo/opengrid-connector
 pkg:cargo/opengrid-connector-mysql
+pkg:cargo/opengrid-connector-postgres
 pkg:cargo/opengrid-connector-sqlite
 pkg:cargo/opengrid-datasource
 pkg:cargo/opengrid-datasource-postgres
@@ -215392,6 +215462,7 @@ pkg:cargo/openscad-customizer-rs
 pkg:cargo/openscad-language-server
 pkg:cargo/openscad-lsp
 pkg:cargo/openscad-rs
+pkg:cargo/openscenario-cli
 pkg:cargo/openscenario-rs
 pkg:cargo/openscion
 pkg:cargo/openscion-core
@@ -215528,8 +215599,10 @@ pkg:cargo/openssl_enc
 pkg:cargo/openssl_provider_forge
 pkg:cargo/openssl_to_rfc
 pkg:cargo/openstack
+pkg:cargo/openstack-cli-accelerator
 pkg:cargo/openstack-cli-api
 pkg:cargo/openstack-cli-auth
+pkg:cargo/openstack-cli-baremetal
 pkg:cargo/openstack-cli-block-storage
 pkg:cargo/openstack-cli-catalog
 pkg:cargo/openstack-cli-compute
@@ -215545,10 +215618,13 @@ pkg:cargo/openstack-cli-network
 pkg:cargo/openstack-cli-object-store
 pkg:cargo/openstack-cli-placement
 pkg:cargo/openstack-cli-plugin
+pkg:cargo/openstack-cli-resource-optimization
+pkg:cargo/openstack-cli-shared-file-system
 pkg:cargo/openstack-keystone
 pkg:cargo/openstack-keystone-api-types
 pkg:cargo/openstack-keystone-core
 pkg:cargo/openstack-keystone-distributed-storage
+pkg:cargo/openstack-sdk-accelerator
 pkg:cargo/openstack-sdk-auth-applicationcredential
 pkg:cargo/openstack-sdk-auth-core
 pkg:cargo/openstack-sdk-auth-federation
@@ -215562,6 +215638,7 @@ pkg:cargo/openstack-sdk-auth-receipt
 pkg:cargo/openstack-sdk-auth-token
 pkg:cargo/openstack-sdk-auth-totp
 pkg:cargo/openstack-sdk-auth-websso
+pkg:cargo/openstack-sdk-baremetal
 pkg:cargo/openstack-sdk-block-storage
 pkg:cargo/openstack-sdk-compute
 pkg:cargo/openstack-sdk-container-infrastructure-management
@@ -215574,6 +215651,8 @@ pkg:cargo/openstack-sdk-network
 pkg:cargo/openstack-sdk-object-store
 pkg:cargo/openstack-sdk-placement
 pkg:cargo/openstack-sdk-plugin-wasm
+pkg:cargo/openstack-sdk-resource-optimization
+pkg:cargo/openstack-sdk-shared-file-system
 pkg:cargo/openstack-sdk-websso-host
 pkg:cargo/openstack-types-accelerator
 pkg:cargo/openstack-types-baremetal
@@ -215589,6 +215668,7 @@ pkg:cargo/openstack-types-load-balancer
 pkg:cargo/openstack-types-network
 pkg:cargo/openstack-types-object-store
 pkg:cargo/openstack-types-placement
+pkg:cargo/openstack-types-resource-optimization
 pkg:cargo/openstack-types-shared-file-system
 pkg:cargo/openstack-vault
 pkg:cargo/openstack_cli
@@ -215916,6 +215996,8 @@ pkg:cargo/opentunnel-cli
 pkg:cargo/opentype
 pkg:cargo/openuhp
 pkg:cargo/openui
+pkg:cargo/openui-gpui
+pkg:cargo/openui-gpui-lang
 pkg:cargo/openui-lang
 pkg:cargo/openuniverse
 pkg:cargo/openusd
@@ -261832,6 +261914,7 @@ pkg:cargo/robohash
 pkg:cargo/roboime-next
 pkg:cargo/roboime-next-protocol
 pkg:cargo/robojackets-robocup-rtp
+pkg:cargo/robokassa
 pkg:cargo/robokit
 pkg:cargo/robomart
 pkg:cargo/robomaster-s1-proto
@@ -261875,6 +261958,8 @@ pkg:cargo/robostickies
 pkg:cargo/robosync
 pkg:cargo/robot
 pkg:cargo/robot-bus
+pkg:cargo/robot-bus-broker
+pkg:cargo/robot-bus-core
 pkg:cargo/robot-bus-msgs
 pkg:cargo/robot-control
 pkg:cargo/robot-description-builder
@@ -262133,6 +262218,14 @@ pkg:cargo/rocket-multipart-form-data
 pkg:cargo/rocket-no-content
 pkg:cargo/rocket-oidc
 pkg:cargo/rocket-openapi
+pkg:cargo/rocket-openapi-elements
+pkg:cargo/rocket-openapi-explorer
+pkg:cargo/rocket-openapi-rapidoc
+pkg:cargo/rocket-openapi-rapipdf
+pkg:cargo/rocket-openapi-redoc
+pkg:cargo/rocket-openapi-rest
+pkg:cargo/rocket-openapi-scalar
+pkg:cargo/rocket-openapi-swagger
 pkg:cargo/rocket-post-as-delete
 pkg:cargo/rocket-query
 pkg:cargo/rocket-raw-response
@@ -262770,6 +262863,7 @@ pkg:cargo/rolldown-notify-debouncer-mini
 pkg:cargo/rolldown-notify-napi
 pkg:cargo/rolldown-notify-types
 pkg:cargo/rolldown_ast_template
+pkg:cargo/rolldown_cache_store
 pkg:cargo/rolldown_common
 pkg:cargo/rolldown_compiler
 pkg:cargo/rolldown_core
@@ -262812,6 +262906,7 @@ pkg:cargo/rolldown_plugin_oxc_runtime
 pkg:cargo/rolldown_plugin_react_refresh_wrapper
 pkg:cargo/rolldown_plugin_replace
 pkg:cargo/rolldown_plugin_reporter
+pkg:cargo/rolldown_plugin_source_phase_wasm
 pkg:cargo/rolldown_plugin_transform
 pkg:cargo/rolldown_plugin_utils
 pkg:cargo/rolldown_plugin_vite_css
@@ -263071,6 +263166,8 @@ pkg:cargo/ronin-types
 pkg:cargo/ronin-validate
 pkg:cargo/ronix
 pkg:cargo/ronkathon
+pkg:cargo/ronkit
+pkg:cargo/ronkit-bevy
 pkg:cargo/ronky
 pkg:cargo/ronky_derive
 pkg:cargo/ronky_exported
@@ -263169,6 +263266,11 @@ pkg:cargo/roopert_macro_root
 pkg:cargo/roopes
 pkg:cargo/roopes-core
 pkg:cargo/roopes-derive
+pkg:cargo/rooq
+pkg:cargo/rooq-core
+pkg:cargo/rooq-entity
+pkg:cargo/rooq-migrate
+pkg:cargo/rooq-schema
 pkg:cargo/roost
 pkg:cargo/roost-cli
 pkg:cargo/roost-dot
@@ -263308,6 +263410,7 @@ pkg:cargo/rordle
 pkg:cargo/rorender-chunk
 pkg:cargo/roreo-common
 pkg:cargo/rori
+pkg:cargo/rori-mc
 pkg:cargo/roris
 pkg:cargo/rorm
 pkg:cargo/rorm-cli
@@ -267812,6 +267915,7 @@ pkg:cargo/rubam
 pkg:cargo/ruban
 pkg:cargo/rubar-core
 pkg:cargo/rubash
+pkg:cargo/rubash-build-info
 pkg:cargo/rubato
 pkg:cargo/rubber
 pkg:cargo/rubber-stamp
@@ -267905,6 +268009,7 @@ pkg:cargo/rubrica-render
 pkg:cargo/rubrica-site
 pkg:cargo/rubrica-wasm-bundle
 pkg:cargo/rubricate
+pkg:cargo/rubricator
 pkg:cargo/rubrique
 pkg:cargo/rubro
 pkg:cargo/rubrowser
@@ -268496,7 +268601,12 @@ pkg:cargo/rulemorph
 pkg:cargo/ruler
 pkg:cargo/rulerpack
 pkg:cargo/rules
+pkg:cargo/rules-chess
+pkg:cargo/rules-draughts
+pkg:cargo/rules-go
 pkg:cargo/rules-machine
+pkg:cargo/rules-shogi
+pkg:cargo/rules-xiangqi
 pkg:cargo/rules_derive
 pkg:cargo/ruleset
 pkg:cargo/ruleset-macros
@@ -268981,6 +269091,7 @@ pkg:cargo/rune-geo-cluster
 pkg:cargo/rune-geofence
 pkg:cargo/rune-geohash
 pkg:cargo/rune-geoip
+pkg:cargo/rune-grammar
 pkg:cargo/rune-graph
 pkg:cargo/rune-graph-gremlin
 pkg:cargo/rune-graph-match
@@ -269582,6 +269693,7 @@ pkg:cargo/runway-accounts
 pkg:cargo/runway-app-host
 pkg:cargo/runway-app-shell
 pkg:cargo/runway-auth
+pkg:cargo/runway-cli
 pkg:cargo/runway-db
 pkg:cargo/runway-middleware
 pkg:cargo/runway-rbx
@@ -269689,27 +269801,42 @@ pkg:cargo/rupia-core
 pkg:cargo/rupia-derive
 pkg:cargo/rupico
 pkg:cargo/rupirate
+pkg:cargo/rupirate-activitylog
+pkg:cargo/rupirate-analytics
+pkg:cargo/rupirate-backup
 pkg:cargo/rupirate-browsershot
 pkg:cargo/rupirate-cashier
 pkg:cargo/rupirate-crawler
 pkg:cargo/rupirate-db-dumper
 pkg:cargo/rupirate-dompdf
 pkg:cargo/rupirate-excel
+pkg:cargo/rupirate-feed
+pkg:cargo/rupirate-holidays
 pkg:cargo/rupirate-honeypot
 pkg:cargo/rupirate-image
+pkg:cargo/rupirate-image-optimizer
+pkg:cargo/rupirate-mailcoach-mailer
+pkg:cargo/rupirate-mailcoach-sdk
 pkg:cargo/rupirate-medialibrary
+pkg:cargo/rupirate-og-image
+pkg:cargo/rupirate-opening-hours
 pkg:cargo/rupirate-passport
 pkg:cargo/rupirate-pdf
 pkg:cargo/rupirate-pdf-to-text
+pkg:cargo/rupirate-period
 pkg:cargo/rupirate-permission
 pkg:cargo/rupirate-response-cache
+pkg:cargo/rupirate-robots-txt
 pkg:cargo/rupirate-sanctum
+pkg:cargo/rupirate-scramble
 pkg:cargo/rupirate-settings
 pkg:cargo/rupirate-simple-excel
 pkg:cargo/rupirate-site-search
+pkg:cargo/rupirate-sitemap
 pkg:cargo/rupirate-socialite
 pkg:cargo/rupirate-spatie-image
 pkg:cargo/rupirate-spreadsheet-ods
+pkg:cargo/rupirate-ssl-certificate
 pkg:cargo/rupirate-suspicious-login
 pkg:cargo/rupirate-tenancy
 pkg:cargo/rupl
@@ -269718,6 +269845,7 @@ pkg:cargo/ruplacer
 pkg:cargo/ruplicity
 pkg:cargo/ruplicity-console
 pkg:cargo/ruplicity-fuse
+pkg:cargo/rupm
 pkg:cargo/rupnp
 pkg:cargo/rupper
 pkg:cargo/rupple
@@ -269840,6 +269968,7 @@ pkg:cargo/rush-env
 pkg:cargo/rush-interpreter-vm
 pkg:cargo/rush-parser
 pkg:cargo/rush-rs
+pkg:cargo/rush-search
 pkg:cargo/rush-sh
 pkg:cargo/rush-shell
 pkg:cargo/rush-sync-server
@@ -269876,6 +270005,7 @@ pkg:cargo/rushdb-types
 pkg:cargo/rushdb-vector
 pkg:cargo/rushdown
 pkg:cargo/rushdown-alert
+pkg:cargo/rushdown-caret
 pkg:cargo/rushdown-d2
 pkg:cargo/rushdown-definition-list
 pkg:cargo/rushdown-diagram
@@ -269889,6 +270019,7 @@ pkg:cargo/rushdown-lumis
 pkg:cargo/rushdown-math
 pkg:cargo/rushdown-meta
 pkg:cargo/rushdown-relative-links
+pkg:cargo/rushdown-tilde
 pkg:cargo/rushdown-toc
 pkg:cargo/rushed
 pkg:cargo/rushell
@@ -270647,6 +270778,7 @@ pkg:cargo/rust-demo-rgrep
 pkg:cargo/rust-dense-bitset
 pkg:cargo/rust-dependency-1
 pkg:cargo/rust-dependency-2
+pkg:cargo/rust-dev-mcp
 pkg:cargo/rust-devicons
 pkg:cargo/rust-diagnostics
 pkg:cargo/rust-dice
@@ -270771,6 +270903,7 @@ pkg:cargo/rust-fs-btrfs
 pkg:cargo/rust-fs-core
 pkg:cargo/rust-fs-erofs
 pkg:cargo/rust-fs-ext4
+pkg:cargo/rust-fs-fat32
 pkg:cargo/rust-fs-mcp
 pkg:cargo/rust-fs-ntfs
 pkg:cargo/rust-fs-squashfs
@@ -271213,6 +271346,7 @@ pkg:cargo/rust-plotter
 pkg:cargo/rust-plugin
 pkg:cargo/rust-plugin-macro
 pkg:cargo/rust-pm
+pkg:cargo/rust-poe-trade
 pkg:cargo/rust-poly
 pkg:cargo/rust-polynomial
 pkg:cargo/rust-pop3-client
@@ -271671,6 +271805,7 @@ pkg:cargo/rust-zero-rest
 pkg:cargo/rust-zero-rpc
 pkg:cargo/rust-zimg
 pkg:cargo/rust-zkl
+pkg:cargo/rust-zmalloc
 pkg:cargo/rust-zmanim
 pkg:cargo/rust-zmanim-cli
 pkg:cargo/rust-zod
@@ -272838,6 +272973,7 @@ pkg:cargo/rustdiff
 pkg:cargo/rustdis
 pkg:cargo/rustdl
 pkg:cargo/rustdllproxy
+pkg:cargo/rustdlna
 pkg:cargo/rustdns
 pkg:cargo/rustdo
 pkg:cargo/rustdoc-assets
@@ -273662,6 +273798,7 @@ pkg:cargo/rustle-bird
 pkg:cargo/rustle-ble
 pkg:cargo/rustle-game
 pkg:cargo/rustle-reader
+pkg:cargo/rustle-sync
 pkg:cargo/rustleaf
 pkg:cargo/rustleaf-macros
 pkg:cargo/rustleaf-macros-internal
@@ -273771,6 +273908,7 @@ pkg:cargo/rustls-extra-roots
 pkg:cargo/rustls-ffi
 pkg:cargo/rustls-fork-shadow-tls
 pkg:cargo/rustls-graviola
+pkg:cargo/rustls-graviola-quic
 pkg:cargo/rustls-helper
 pkg:cargo/rustls-hot-reload
 pkg:cargo/rustls-jls
@@ -273963,7 +274101,10 @@ pkg:cargo/rustnx-data
 pkg:cargo/rustnx-data-build
 pkg:cargo/rustnx-health-checks
 pkg:cargo/rustnx-hosting
+pkg:cargo/rustnx-http
 pkg:cargo/rustnx-openapi
+pkg:cargo/rustnx-resilience
+pkg:cargo/rustnx-telemetry
 pkg:cargo/rustnx-web
 pkg:cargo/rusto
 pkg:cargo/rusto-core
@@ -274540,6 +274681,11 @@ pkg:cargo/rustveil
 pkg:cargo/rustveil-cli
 pkg:cargo/rustveil-core
 pkg:cargo/rustveil-macros
+pkg:cargo/rustvel-browser
+pkg:cargo/rustvel-core
+pkg:cargo/rustvel-crypto
+pkg:cargo/rustvel-macros
+pkg:cargo/rustvel-validate
 pkg:cargo/rustvello
 pkg:cargo/rustvello-cli
 pkg:cargo/rustvello-core
@@ -274628,6 +274774,7 @@ pkg:cargo/rustx-engine
 pkg:cargo/rustx-lang
 pkg:cargo/rustx-lsp
 pkg:cargo/rustx-macro
+pkg:cargo/rustx-native
 pkg:cargo/rustx-os
 pkg:cargo/rustx-webview
 pkg:cargo/rustx_core
@@ -274796,6 +274943,8 @@ pkg:cargo/rusty-haystack-core
 pkg:cargo/rusty-haystack-mcp
 pkg:cargo/rusty-haystack-server
 pkg:cargo/rusty-hermit
+pkg:cargo/rusty-hiccups
+pkg:cargo/rusty-hiccups-core
 pkg:cargo/rusty-hkt
 pkg:cargo/rusty-hook
 pkg:cargo/rusty-hooks
@@ -275552,6 +275701,7 @@ pkg:cargo/rustyphoenixlecture
 pkg:cargo/rustyphoenixmandelbrot
 pkg:cargo/rustyphoenixmandlebrot
 pkg:cargo/rustyphoenixmicrobenchmark
+pkg:cargo/rustyphoenixmockfiledfb
 pkg:cargo/rustyphoenixnextversion
 pkg:cargo/rustyphoenixpng
 pkg:cargo/rustyphoenixreleasenotegenerator
@@ -275628,10 +275778,15 @@ pkg:cargo/rustytracer
 pkg:cargo/rustytti
 pkg:cargo/rustyttp
 pkg:cargo/rustytweet
+pkg:cargo/rustyui
 pkg:cargo/rustyui-components
 pkg:cargo/rustyui-core
 pkg:cargo/rustyui-desktop
+pkg:cargo/rustyui-icons
+pkg:cargo/rustyui-layout
 pkg:cargo/rustyui-mobile
+pkg:cargo/rustyui-motion
+pkg:cargo/rustyui-render
 pkg:cargo/rustyui-web
 pkg:cargo/rustyvel
 pkg:cargo/rustyvi
@@ -291473,6 +291628,7 @@ pkg:cargo/skeletree-mcp
 pkg:cargo/skeletree-store
 pkg:cargo/skellige
 pkg:cargo/skelly
+pkg:cargo/skelly-ble
 pkg:cargo/skelopy
 pkg:cargo/skelphore
 pkg:cargo/skely
@@ -291773,6 +291929,7 @@ pkg:cargo/skillsrs-skillstore
 pkg:cargo/skillsrs-upstream
 pkg:cargo/skilltest-cli
 pkg:cargo/skilltest-core
+pkg:cargo/skilltest-fake-provider
 pkg:cargo/skillview
 pkg:cargo/skillward
 pkg:cargo/skillwright
@@ -291799,6 +291956,7 @@ pkg:cargo/skimasque-policy
 pkg:cargo/skimasque-protocol
 pkg:cargo/skimmd
 pkg:cargo/skimmer
+pkg:cargo/skimp
 pkg:cargo/skimple
 pkg:cargo/skimtoken
 pkg:cargo/skin
@@ -291880,6 +292038,7 @@ pkg:cargo/skippy-tokenizer
 pkg:cargo/skippy-topology
 pkg:cargo/skippydb
 pkg:cargo/skir-client
+pkg:cargo/skir-rpc
 pkg:cargo/skirm
 pkg:cargo/skiss
 pkg:cargo/skiss-core
@@ -292159,6 +292318,7 @@ pkg:cargo/skyzen-cloudflare
 pkg:cargo/skyzen-cloudflare-admin
 pkg:cargo/skyzen-core
 pkg:cargo/skyzen-h1
+pkg:cargo/skyzen-h2
 pkg:cargo/skyzen-hyper
 pkg:cargo/skyzen-lambda
 pkg:cargo/skyzen-macros
