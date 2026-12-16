@@ -23,7 +23,7 @@ import (
 
 func main() {
 	f, err := os.Create("purls.fst")
-	var purlCount int
+	purlCount := 0
 	if err != nil {
 		log.Fatal(err)
 	}
@@ -55,7 +55,6 @@ func main() {
 }
 
 func insert_purls(builder *vellum.Builder, file string) int {
-	var err error
 	// #nosec G304
 	data, _ := os.ReadFile(file)
 	lines := strings.FieldsFunc(string(data), func(r rune) bool {
@@ -65,7 +64,7 @@ func insert_purls(builder *vellum.Builder, file string) int {
 
 	log.Printf("Insert PURLs from %s in FST", file)
 	for _, line := range lines {
-		err = builder.Insert([]byte(line), 0)
+		err := builder.Insert([]byte(line), 0)
 		if err != nil {
 			log.Fatal(err)
 		}
