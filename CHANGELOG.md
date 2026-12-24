@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.15.231 (2026-12-24)
+
+ - Update FST with latest PURLs
+
 ## v1.15.230 (2026-12-23)
 
  - Update FST with latest PURLs
